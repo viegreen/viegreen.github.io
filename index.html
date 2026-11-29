@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>VieGreen – Vệ sinh trường học, nhà ở, văn phòng, sau xây dựng · Lục Nam, Bắc Ninh</title>
-<meta name="description" content="VieGreen nhận vệ sinh trường học, nhà ở, văn phòng, vệ sinh sau xây dựng tại Lục Nam, Bắc Lũng và Bắc Ninh. Báo giá rõ từng hạng mục, có ảnh trước và sau. Hotline/Zalo 0922 225 263.">
+<title>VieGreen – Vệ sinh trường học, nhà ở, văn phòng, sau xây dựng · Bắc Lũng, Bắc Ninh</title>
+<meta name="description" content="VieGreen (Nội Đông, Bắc Lũng, Bắc Ninh) nhận vệ sinh trường học, nhà ở, văn phòng, vệ sinh sau xây dựng tại Bắc Lũng, Lục Nam và toàn tỉnh Bắc Ninh. Báo giá rõ từng hạng mục, có ảnh trước và sau. Hotline/Zalo 0922 225 263.">
 <meta property="og:title" content="VieGreen – Chăm sóc không gian, Tri ân cội nguồn">
 <meta property="og:description" content="Vệ sinh trường học, nhà ở, văn phòng, sau xây dựng tại Lục Nam – Bắc Ninh. Báo giá trong 30 giây. Hotline/Zalo 0922 225 263.">
 <meta property="og:image" content="https://viegreen.github.io/icons/icon-512.png">
@@ -254,16 +254,24 @@ footer li svg{width:17px;height:17px;color:var(--chanh);margin-top:3px}
 footer .mxh{display:flex;gap:10px;margin-top:18px}
 footer .mxh a{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);transition:background .2s}
 footer .mxh a:hover{background:var(--la);color:#fff}
-footer .mxh svg{width:19px;height:19px}
+footer .mxh svg{width:22px;height:22px}footer .mxh a.th{background:#fff;border-color:#fff}footer .mxh a.th svg{width:26px;height:26px}
 footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:13.5px;color:rgba(255,255,255,.55)}
 
+.ban-do{margin-top:24px;border-radius:24px;overflow:hidden;border:1px solid var(--vien);box-shadow:var(--bong);position:relative;background:#e8efe9}
+.ban-do iframe{display:block;width:100%;height:300px;border:0}
+.ban-do .the-dc{position:absolute;left:14px;top:14px;background:#fff;border-radius:16px;padding:11px 15px;box-shadow:0 12px 28px -12px rgba(0,0,0,.35);display:flex;gap:12px;align-items:center;max-width:calc(100% - 28px)}
+.ban-do .the-dc i{width:40px;height:40px;border-radius:12px;background:var(--dam);color:#fff;display:grid;place-items:center;flex:none}
+.ban-do .the-dc i svg{width:20px;height:20px}
+.ban-do .the-dc b{display:block;font-size:15px}.ban-do .the-dc a{font-size:13.5px;font-weight:700;color:var(--xanh);text-decoration:none}
+.kenh i.thuong-hieu{background:none}.kenh i.thuong-hieu svg{width:44px;height:44px}
+.nut svg.th{width:22px;height:22px}
 /* nút nổi */
-.zalo-noi{position:fixed;right:22px;bottom:24px;z-index:60;width:60px;height:60px;border-radius:50%;background:#0068ff;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,104,255,.8);text-decoration:none;font-weight:800;font-size:14px;letter-spacing:.02em}
-.zalo-noi::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #0068ff;animation:vong 2s ease-out infinite}
+.zalo-noi{position:fixed;right:22px;bottom:24px;z-index:60;width:62px;height:62px;border-radius:18px;display:block;box-shadow:0 14px 30px -10px rgba(0,104,255,.8);text-decoration:none}.zalo-noi svg{width:62px;height:62px;display:block;position:relative;z-index:1}
+.zalo-noi::before{content:"";position:absolute;inset:0;border-radius:18px;border:2px solid #0068ff;animation:vong 2s ease-out infinite}
 @keyframes vong{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
 .thanh-duoi{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:none;gap:8px;padding:7px;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px;box-shadow:0 12px 30px -10px rgba(0,0,0,.35);border:1px solid var(--vien)}
 .thanh-duoi a{flex:1;padding:13px 8px;font-size:14.5px}
-.thanh-duoi a.zl{flex:0 0 50px;padding:0;background:#0068ff;color:#fff;font-size:13px}
+.thanh-duoi a.zl{flex:0 0 48px;padding:0;background:none;box-shadow:none}.thanh-duoi a.zl svg{width:48px;height:48px}
 
 .hien{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .hien.ra{opacity:1;transform:none}
@@ -316,6 +324,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   .lh .hop{border-radius:26px}
   .mh .noi.a{left:-6px}.mh .noi.b{right:-4px}
   .thanh-duoi{display:flex}
+  .ban-do iframe{height:260px}
   .kenh .mui{display:none}.kenh b{font-size:15px}
   .zalo-noi{display:none}
   .top .goi{display:none}
@@ -354,6 +363,8 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
     <symbol id="i-them" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
     <symbol id="i-keo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></symbol>
     <symbol id="i-sao" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.4 5.6 4.9 10.1 10.5 10.5-5.6.4-10.1 4.9-10.5 10.5C11.6 16.9 7.1 12.4 1.5 12 7.1 11.6 11.6 7.1 12 1.5z"/></symbol>
+    <symbol id="b-zalo" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#0068ff"/><path d="M24 9.5c-9.1 0-16.5 6.1-16.5 13.7 0 4.3 2.4 8.1 6.1 10.6l-1.2 5.4c-.1.5.4.9.9.6l5.8-3.2c1.6.4 3.2.5 4.9.5 9.1 0 16.5-6.1 16.5-13.7S33.1 9.5 24 9.5z" fill="#fff"/><text x="24" y="27.2" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="10.8" fill="#0068ff">Zalo</text></symbol>
+    <symbol id="b-fb" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#1877f2"/><path d="M33.2 30.9l1.1-6.9h-6.6v-4.5c0-1.9.9-3.7 3.9-3.7h3V9.9s-2.7-.5-5.3-.5c-5.4 0-9 3.3-9 9.2V24h-6v6.9h6v16.8a24 24 0 0 0 7.4 0V30.9z" fill="#fff"/></symbol>
     <symbol id="i-la" viewBox="0 0 100 100" fill="currentColor"><path d="M50 4C26 26 18 52 30 74c6 11 14 17 20 22 6-5 14-11 20-22C82 52 74 26 50 4zm0 18c4 16 4 36 0 66-4-30-4-50 0-66z"/></symbol>
   </defs>
 </svg>
@@ -370,12 +381,12 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   <svg class="la-nen" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-la"/></svg>
   <div class="khung">
     <div>
-      <span class="vung"><svg class="i"><use href="#i-dinh"/></svg>Lục Nam · Bắc Lũng · Bắc Ninh</span>
+      <span class="vung"><svg class="i"><use href="#i-dinh"/></svg>Nội Đông · Bắc Lũng · Bắc Ninh</span>
       <h1>Không gian sạch,<br><em>an tâm trọn vẹn.</em></h1>
       <p class="mo-ta">VieGreen nhận vệ sinh trường học, nhà ở, văn phòng và vệ sinh sau xây dựng. Báo giá rõ từng hạng mục, làm xong có ảnh trước và sau để anh chị kiểm tra.</p>
       <div class="hang-nut">
         <a class="nut chinh" href="/baogia/?nguon=website">Báo giá trong 30 giây <svg class="i"><use href="#i-mui"/></svg></a>
-        <a class="nut vien" href="https://zalo.me/0922225263" target="_blank" rel="noopener"><svg class="i"><use href="#i-tin"/></svg>Nhắn Zalo</a>
+        <a class="nut vien" href="https://zalo.me/0922225263" target="_blank" rel="noopener"><svg class="th"><use href="#b-zalo"/></svg>Nhắn Zalo</a>
       </div>
       <div class="diem">
         <span><svg><use href="#i-ok"/></svg>Khảo sát miễn phí</span>
@@ -581,13 +592,15 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
       <div class="trai">
         <span class="nhan"><svg><use href="#i-la"/></svg>Liên hệ</span>
         <h2 style="margin-top:12px">Cần báo giá? Gọi hoặc nhắn VieGreen</h2>
-        <p class="nho" style="font-size:16px;margin:12px 0 0">Nhận lịch 6h – 20h hằng ngày.</p>
+        <p class="nho" style="font-size:16px;margin:12px 0 0">Nhận lịch 6h – 20h hằng ngày · Nội Đông, Bắc Lũng, Bắc Ninh.</p>
         <div class="kenh">
           <a href="tel:0922225263"><i style="background:linear-gradient(135deg,#17a383,#0e7a6b)"><svg><use href="#i-goi"/></svg></i><span><small>Hotline</small><b>0922 225 263</b></span><svg class="i mui"><use href="#i-mui"/></svg></a>
-          <a href="https://zalo.me/0922225263" target="_blank" rel="noopener"><i style="background:#0068ff"><svg><use href="#i-tin"/></svg></i><span><small>Zalo</small><b>0922 225 263</b></span><svg class="i mui"><use href="#i-mui"/></svg></a>
-          <a href="https://www.facebook.com/viegreenbn" target="_blank" rel="noopener"><i style="background:#1877f2"><svg><use href="#i-fb"/></svg></i><span><small>Facebook</small><b>facebook.com/viegreenbn</b></span><svg class="i mui"><use href="#i-mui"/></svg></a>
+          <a href="https://zalo.me/0922225263" target="_blank" rel="noopener"><i class="thuong-hieu"><svg><use href="#b-zalo"/></svg></i><span><small>Zalo</small><b>0922 225 263</b></span><svg class="i mui"><use href="#i-mui"/></svg></a>
+          <a href="https://www.facebook.com/viegreenbn" target="_blank" rel="noopener"><i class="thuong-hieu"><svg><use href="#b-fb"/></svg></i><span><small>Facebook</small><b>facebook.com/viegreenbn</b></span><svg class="i mui"><use href="#i-mui"/></svg></a>
           <a href="mailto:viegreenbn@gmail.com"><i style="background:linear-gradient(135deg,#f6a15b,#e3703b)"><svg><use href="#i-thu"/></svg></i><span><small>Email</small><b>viegreenbn@gmail.com</b></span><svg class="i mui"><use href="#i-mui"/></svg></a>
         </div>
+        <div class="ban-do"><iframe src="https://maps.google.com/maps?q=21.2584476,106.3333414&z=15&output=embed" loading="lazy" title="Bản đồ VieGreen – Nội Đông, Bắc Lũng, Bắc Ninh"></iframe>
+          <div class="the-dc"><i><svg><use href="#i-dinh"/></svg></i><span><b>Nội Đông, Bắc Lũng, Bắc Ninh</b><a href="https://www.google.com/maps/search/?api=1&query=21.2584476%2C106.3333414" target="_blank" rel="noopener">Chỉ đường →</a></span></div></div>
       </div>
       <div class="phai">
         <svg class="la-nen" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-la" fill="#fff"/></svg>
@@ -607,21 +620,21 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
       <div>
         <a class="logo" href="#"><img src="/icons/icon-192.png" alt=""><span>VieGreen<small>Chăm sóc không gian</small></span></a>
         <p style="margin:0;max-width:330px">Chăm sóc không gian, Tri ân cội nguồn. Vệ sinh trường học, nhà ở, văn phòng và công trình tại Lục Nam – Bắc Ninh.</p>
-        <div class="mxh"><a href="https://www.facebook.com/viegreenbn" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a><a href="https://zalo.me/0922225263" target="_blank" rel="noopener" aria-label="Zalo"><svg><use href="#i-tin"/></svg></a><a href="mailto:viegreenbn@gmail.com" aria-label="Email"><svg><use href="#i-thu"/></svg></a></div>
+        <div class="mxh"><a href="https://www.facebook.com/viegreenbn" target="_blank" rel="noopener" aria-label="Facebook" class="th"><svg><use href="#b-fb"/></svg></a><a href="https://zalo.me/0922225263" target="_blank" rel="noopener" aria-label="Zalo" class="th"><svg><use href="#b-zalo"/></svg></a><a href="mailto:viegreenbn@gmail.com" aria-label="Email"><svg><use href="#i-thu"/></svg></a></div>
       </div>
       <div><h4>Dịch vụ</h4><ul><li><a href="#dichvu">Vệ sinh trường học</a></li><li><a href="#dichvu">Nhà ở, văn phòng</a></li><li><a href="#dichvu">Sau xây dựng</a></li><li><a href="#dichvu">Tấm pin mặt trời</a></li><li><a href="#dichvu">Sân Pickleball, Tennis</a></li></ul></div>
-      <div><h4>Liên hệ</h4><ul><li><svg><use href="#i-goi"/></svg><a href="tel:0922225263">0922 225 263</a></li><li><svg><use href="#i-thu"/></svg><a href="mailto:viegreenbn@gmail.com">viegreenbn@gmail.com</a></li><li><svg><use href="#i-gio"/></svg><span>6h – 20h hằng ngày</span></li><li><svg><use href="#i-dinh"/></svg><span>Lục Nam, Bắc Lũng, Bắc Ninh</span></li></ul></div>
+      <div><h4>Liên hệ</h4><ul><li><svg><use href="#i-goi"/></svg><a href="tel:0922225263">0922 225 263</a></li><li><svg><use href="#i-thu"/></svg><a href="mailto:viegreenbn@gmail.com">viegreenbn@gmail.com</a></li><li><svg><use href="#i-gio"/></svg><span>6h – 20h hằng ngày</span></li><li><svg><use href="#i-dinh"/></svg><a href="https://www.google.com/maps/search/?api=1&query=21.2584476%2C106.3333414" target="_blank" rel="noopener">Nội Đông, Bắc Lũng, Bắc Ninh</a></li></ul></div>
       <div><h4>Tiện ích</h4><ul><li><a href="/baogia/?nguon=website">Báo giá trong 30 giây</a></li><li><a href="#hoidap">Hỏi đáp</a></li><li><a href="/app/">Ứng dụng VIEGREEN</a></li></ul></div>
     </div>
-    <div class="duoi"><span>© 2026 VieGreen · Chăm sóc không gian, Tri ân cội nguồn</span><span>Hotline/Zalo <a href="tel:0922225263">0922 225 263</a></span></div>
+    <div class="duoi"><span>© 2026 VieGreen · Nội Đông, Bắc Lũng, Bắc Ninh</span><span>Hotline/Zalo <a href="tel:0922225263">0922 225 263</a></span></div>
   </div>
 </footer>
 
-<a class="zalo-noi" href="https://zalo.me/0922225263" target="_blank" rel="noopener" aria-label="Nhắn Zalo VieGreen">Zalo</a>
+<a class="zalo-noi" href="https://zalo.me/0922225263" target="_blank" rel="noopener" aria-label="Nhắn Zalo VieGreen"><svg><use href="#b-zalo"/></svg></a>
 <div class="thanh-duoi">
   <a class="nut dam" href="tel:0922225263"><svg class="i"><use href="#i-goi"/></svg>Gọi ngay</a>
   <a class="nut chinh" href="/baogia/?nguon=website">Báo giá 30 giây</a>
-  <a class="nut zl" href="https://zalo.me/0922225263" target="_blank" rel="noopener" aria-label="Zalo">Zalo</a>
+  <a class="nut zl" href="https://zalo.me/0922225263" target="_blank" rel="noopener" aria-label="Zalo"><svg><use href="#b-zalo"/></svg></a>
 </div>
 
 <script>
