@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VIEGREEN</title>
+<meta name="theme-color" content="#0d6b61">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="VIEGREEN">
+<style>
+  :root{--xanh:#0d6b61;--xanh2:#17a383;--chu:#10201d;--mo:#5f716d;--nen:#eef4f2}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--nen);color:var(--chu);min-height:100vh;display:flex;flex-direction:column}
+  header{background:linear-gradient(135deg,var(--xanh2),var(--xanh));color:#fff;padding:calc(28px + env(safe-area-inset-top)) 22px 64px;text-align:center}
+  header img{width:76px;height:76px;border-radius:20px;background:#fff;object-fit:contain;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+  header h1{margin:14px 0 4px;font-size:24px;letter-spacing:.5px}
+  header p{margin:0;opacity:.9;font-size:14px}
+  main{width:100%;max-width:480px;margin:-40px auto 0;padding:0 16px 28px;flex:1}
+  a.nut{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:16px 18px;margin-bottom:12px;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(10,40,35,.06),0 8px 24px rgba(10,40,35,.08)}
+  a.nut:active{transform:scale(.99)}
+  .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;flex:0 0 46px;background:#e2f4ef}
+  .nut b{display:block;font-size:16.5px}
+  .nut small{display:block;color:var(--mo);font-size:13px;margin-top:2px;line-height:1.35}
+  .nut .mui{margin-left:auto;color:var(--mo);font-size:20px}
+  #cai{display:none;width:100%;border:0;border-radius:14px;padding:14px;font-size:16px;font-weight:700;background:var(--xanh);color:#fff;margin:6px 0 12px;cursor:pointer}
+  .goi-y{font-size:13px;color:var(--mo);line-height:1.5;background:#fff;border-radius:14px;padding:12px 14px}
+  footer{text-align:center;color:var(--mo);font-size:12px;padding:0 0 calc(16px + env(safe-area-inset-bottom))}
+</style>
+</head>
+<body>
+<header>
+  <img src="/icons/icon-192.png" alt="VIEGREEN">
+  <h1>VIEGREEN</h1>
+  <p>Chăm sóc không gian · Vệ sinh công nghiệp</p>
+</header>
+<main>
+  <button id="cai">⬇ Cài VIEGREEN lên điện thoại</button>
+  <a class="nut" href="/baogia/"><span class="ic">💬</span><span><b>Báo giá cho khách</b><small>Khách chọn dịch vụ, nhập diện tích, xem giá ngay</small></span><span class="mui">›</span></a>
+  <a class="nut" href="/quanly/"><span class="ic">📊</span><span><b>Quản lý</b><small>Báo giá, khách hàng, kho, bán hàng, thị trường</small></span><span class="mui">›</span></a>
+  <a class="nut" href="/nhanvien/"><span class="ic">🧭</span><span><b>Nhân viên</b><small>Thị trường, đi công trình: ghé khách, check-in, đơn hàng</small></span><span class="mui">›</span></a>
+  <a class="nut" href="/"><span class="ic">🌿</span><span><b>Website công ty</b><small>Giới thiệu dịch vụ VIEGREEN</small></span><span class="mui">›</span></a>
+  <div class="goi-y" id="goi-y"></div>
+</main>
+<footer>Hotline / Zalo 0922 225 263 · viegreenbn@gmail.com</footer>
+<script>
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+  const daCai = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const gy = document.getElementById("goi-y");
+  if (daCai) gy.style.display = "none";
+  else gy.innerHTML = ios
+    ? "<b>Cài lên iPhone:</b> mở trang này bằng Safari, bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) rồi chọn <b>Thêm vào MH chính</b>."
+    : "<b>Cài lên điện thoại:</b> bấm nút <b>Cài VIEGREEN</b> ở trên, hoặc mở menu ⋮ của Chrome rồi chọn <b>Thêm vào màn hình chính</b>.";
+  let hoi = null;
+  addEventListener("beforeinstallprompt", e => { e.preventDefault(); hoi = e; document.getElementById("cai").style.display = "block"; });
+  document.getElementById("cai").onclick = async () => { if (!hoi) return; hoi.prompt(); await hoi.userChoice; hoi = null; document.getElementById("cai").style.display = "none"; };
+</script>
+</body>
+</html>
