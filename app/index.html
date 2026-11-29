@@ -26,7 +26,7 @@
   .hang img{width:52px;height:52px;border-radius:16px;background:#fff;object-fit:contain;padding:4px;box-shadow:0 10px 26px -8px rgba(0,0,0,.4)}
   .hang b{display:block;font-size:20px;letter-spacing:.03em}
   .hang small{display:block;font-size:13px;opacity:.8}
-  .hang a{margin-left:auto;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);text-decoration:none;font-size:19px}
+  .hang a{margin-left:auto;color:#fff;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);text-decoration:none;font-size:19px}
   header h1{font-size:28px;line-height:1.2;margin:28px 0 6px;letter-spacing:-.02em}
   header h1 em{font-style:normal;background:linear-gradient(90deg,var(--chanh),#7ef0c8);-webkit-background-clip:text;background-clip:text;color:transparent}
   header p{margin:0;opacity:.85;font-size:15px}
@@ -48,7 +48,7 @@
   a.o small{color:var(--mo);font-size:13px;line-height:1.4}
   #cai{display:none;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:999px;padding:15px;font:700 16px var(--font);background:var(--chanh);color:#0b2a24;margin:0 0 14px;cursor:pointer;box-shadow:0 10px 30px -12px rgba(160,210,60,.9)}
   .goi-y{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--mo);line-height:1.5;background:#fff;border:1px dashed #cfe2db;border-radius:18px;padding:14px 16px;margin-top:14px}
-  .goi-y i{font-style:normal;font-size:20px}
+  .goi-y i{font-style:normal;flex:none;display:grid}
   .lien{display:flex;gap:10px;margin-top:14px}
   .lien a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;border-radius:16px;background:#fff;border:1px solid var(--vien);text-decoration:none;color:var(--chu);font-weight:700;font-size:14.5px}
   footer{text-align:center;color:var(--mo);font-size:12px;padding:6px 0 calc(18px + env(safe-area-inset-bottom))}
@@ -60,18 +60,18 @@
 <body>
 <header>
   <div class="dau">
-    <div class="hang"><img src="/icons/icon-192.png" alt=""><div><b>VIEGREEN</b><small>Chăm sóc không gian</small></div><a href="tel:0922225263" aria-label="Gọi hotline">📞</a></div>
+    <div class="hang"><img src="/icons/icon-192.png" alt=""><div><b>VIEGREEN</b><small>Chăm sóc không gian</small></div><a href="tel:0922225263" aria-label="Gọi hotline"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a></div>
     <h1 id="chao">Chào anh chị,<br><em>hôm nay làm gì?</em></h1>
     <p>Chọn một mục bên dưới để bắt đầu.</p>
   </div>
 </header>
 <main>
-  <button id="cai">⬇ Cài VIEGREEN lên điện thoại</button>
+  <button id="cai" ><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Cài VIEGREEN lên điện thoại</button>
   <a class="the-chinh hien" href="/baogia/">
     <span class="nhan">30 giây</span>
     <b>Báo giá cho khách</b>
     <small>Khách chọn dịch vụ, nhập diện tích, xem giá ước tính ngay và để lại số điện thoại.</small>
-    <span class="mui">→</span>
+    <span class="mui"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
   </a>
   <div class="luoi">
     <a class="o hien" style="animation-delay:.06s" href="/quanly/">
@@ -91,7 +91,7 @@
       <b>Nhắn Zalo</b><small>Hỏi nhanh VieGreen</small>
     </a>
   </div>
-  <div class="goi-y" id="goi-y"><i>📲</i><span id="goi-y-chu"></span></div>
+  <div class="goi-y" id="goi-y"><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0e7a6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></i><span id="goi-y-chu"></span></div>
 </main>
 <footer>Hotline / Zalo 0922 225 263 · viegreenbn@gmail.com</footer>
 <script>
