@@ -23,25 +23,29 @@
 </head>
 <body>
 <div class="the" id="the">Đang mở app nhân viên…</div>
+<script src="/khung.js"></script>
 <script>
-  // App nhân viên chạy trên Google Apps Script. Link có mã riêng của công ty nên không ghi ở đây:
-  // nhân viên dán link quản lý gửi qua Zalo MỘT lần, máy tự nhớ cho các lần sau.
-  const GOC = "https://script.google.com/macros/s/";
-  const KEY = "vg-link-nhanvien";
-  const hop = s => { try { const u = new URL(s.trim()); return u.href.startsWith(GOC) && /\/exec$/.test(u.pathname) && u.searchParams.get("nv") ? u.href : ""; } catch (e) { return ""; } };
-  const doi = new URLSearchParams(location.search).has("doi");
-  const cu = doi ? "" : hop(localStorage.getItem(KEY) || "");
-  if (cu) location.replace(cu);
+  // App nhân viên chạy trên Google Apps Script, mở trong khung để giữ link ngắn viegreen.github.io/nhanvien.
+  // Link có mã riêng của công ty nên không ghi ở đây: nhân viên dán link quản lý gửi qua Zalo MỘT lần, máy tự nhớ.
+  const KEY = "vg-nv-ma", KEY_CU = "vg-link-nhanvien";
+  const layMa = s => { try { const u = new URL(String(s || "").trim());
+    const ok = (u.hostname === "script.google.com" && /\/exec$/.test(u.pathname)) || (u.hostname === "viegreen.github.io" && /^\/(a|nhanvien)\/?$/.test(u.pathname));
+    const m = u.searchParams.get("nv"); return ok && m && /^[\w-]{6,80}$/.test(m) ? m : ""; } catch (e) { return ""; } };
+  const q = new URLSearchParams(location.search), doi = q.has("doi");
+  if (q.get("nv") && /^[\w-]{6,80}$/.test(q.get("nv"))) localStorage.setItem(KEY, q.get("nv"));   // mở bằng link ngắn có sẵn mã
+  if (!localStorage.getItem(KEY) && localStorage.getItem(KEY_CU)) { const m = layMa(localStorage.getItem(KEY_CU)); if (m) localStorage.setItem(KEY, m); }
+  const ma = doi ? "" : localStorage.getItem(KEY) || "";
+  if (ma) { document.getElementById("the").remove(); document.body.style.display = "block"; document.body.style.padding = "0"; moKhung("nv=" + encodeURIComponent(ma), "Nhân viên · VIEGREEN"); if (q.has("nv")) history.replaceState(null, "", "/nhanvien/"); }
   else {
     document.getElementById("the").innerHTML = `<h1>App nhân viên VIEGREEN</h1>
-      <p>Dán <b>link app nhân viên</b> quản lý gửi cho bạn qua Zalo (bắt đầu bằng script.google.com…). Chỉ cần dán một lần, lần sau bấm biểu tượng VIEGREEN là vào thẳng.</p>
-      <textarea id="link" placeholder="https://script.google.com/macros/s/…/exec?nv=…"></textarea>
+      <p>Dán <b>link app nhân viên</b> quản lý gửi cho bạn qua Zalo. Chỉ cần dán một lần, lần sau bấm biểu tượng VIEGREEN là vào thẳng.</p>
+      <textarea id="link" placeholder="Dán link app nhân viên ở đây"></textarea>
       <button id="luu">Vào app</button><div class="loi" id="loi"></div>
       <p style="margin:12px 0 0;font-size:13px"><a href="/app/">← Về trang VIEGREEN</a></p>`;
     document.getElementById("luu").onclick = () => {
-      const l = hop(document.getElementById("link").value);
-      if (!l) { document.getElementById("loi").textContent = "Link chưa đúng. Hỏi quản lý gửi lại link app nhân viên."; return; }
-      localStorage.setItem(KEY, l); location.replace(l);
+      const m = layMa(document.getElementById("link").value);
+      if (!m) { document.getElementById("loi").textContent = "Link chưa đúng. Hỏi quản lý gửi lại link app nhân viên."; return; }
+      localStorage.setItem(KEY, m); location.replace("/nhanvien/");
     };
   }
 </script>

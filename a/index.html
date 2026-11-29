@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VIEGREEN</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a4f48">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<script src="/khung.js"></script>
+</head>
+<body>
+<script>
+  // Link ngắn chung: viegreen.github.io/a/?<tham số> mở đúng trang của app VIEGREEN (Google Apps Script) với cùng tham số.
+  // VD: /a/?xem=BG-...&k=... (báo giá gửi khách), /a/?ks=... (khảo sát), /a/?wc=... (QR vệ sinh), /a/?gh=... (giao hàng), /a/?nv=... (app nhân viên)
+  const q = new URLSearchParams(location.search), ten = q.has("xem") ? "Báo giá · VIEGREEN" : q.has("ks") ? "Khảo sát · VIEGREEN" : q.has("wc") ? "Phiếu vệ sinh · VIEGREEN"
+    : q.has("gh") ? "Giao hàng · VIEGREEN" : q.has("nv") ? "Nhân viên · VIEGREEN" : q.has("yc") ? "Báo giá vệ sinh nhanh · VIEGREEN" : "VIEGREEN";
+  if (q.get("nv")) location.replace("/nhanvien/?nv=" + encodeURIComponent(q.get("nv")));   // app nhân viên: nhớ mã trên máy
+  else moKhung(location.search.replace(/^\?/, ""), ten);
+</script>
+</body>
+</html>

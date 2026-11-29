@@ -2,20 +2,19 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Quản lý · VIEGREEN</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0d6b61">
+<meta name="theme-color" content="#0a4f48">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png">
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:15px system-ui,sans-serif;color:#5f716d;background:#eef3f1}a{color:#0d6b61}</style>
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<script src="/khung.js"></script>
 </head>
 <body>
-<p>Đang mở trang quản lý… <a id="di" href="#">Bấm vào đây nếu chưa tự mở</a></p>
 <script>
-  // Trang quản lý chạy trên Google Apps Script; không có mã đăng nhập thì hiện màn đăng nhập tài khoản.
-  const u = "https://script.google.com/macros/s/AKfycbwJX0pLLl98KodPlkcP9AjDBnBucIvGQLF-Yu025OCQ97fuDa0fIpqHG0uxDpO1ADMUjA/exec";
-  document.getElementById("di").href = u; location.replace(u);
+  // Trang quản lý (Google Apps Script) mở trong khung, giữ link ngắn viegreen.github.io/quanly. Chưa đăng nhập thì hiện màn đăng nhập.
+  moKhung("", "Quản lý · VIEGREEN");
 </script>
 </body>
 </html>
