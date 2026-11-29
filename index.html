@@ -265,6 +265,23 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
 .ban-do .the-dc b{display:block;font-size:15px}.ban-do .the-dc a{font-size:13.5px;font-weight:700;color:var(--xanh);text-decoration:none}
 .kenh i.thuong-hieu{background:none}.kenh i.thuong-hieu svg{width:44px;height:44px}
 .nut svg.th{width:22px;height:22px}
+/* hình minh hoạ */
+.mh .anh-chinh{position:relative;border-radius:32px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);border:6px solid rgba(255,255,255,.14)}
+.mh .anh-chinh img{width:100%;height:auto;display:block}
+.mh .phieu{position:absolute;left:-96px;bottom:-56px;width:270px;padding:18px;border-radius:22px;z-index:2}
+.mh .phieu .dv{padding:9px 12px;font-size:14px;margin-bottom:8px}
+.mh .phieu .gia{padding:12px;margin-top:10px}.mh .phieu .gia b{font-size:25px}
+.mh .noi.a{left:auto;right:-18px;bottom:90px}
+.dvu .anh{display:block;margin:-28px -28px 0;height:180px;overflow:hidden;position:relative}
+.dvu .anh img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.dvu:hover .anh img{transform:scale(1.06)}
+.dvu .anh+.ic{margin-top:-30px;border:4px solid #fff;width:62px;height:62px;border-radius:19px}
+.dvu.lon{display:grid;grid-template-columns:1.1fr .9fr;padding:0}
+.dvu.lon .noi-dung{padding:30px;display:flex;flex-direction:column;position:relative}
+.dvu.lon .anh-ben{position:relative;overflow:hidden;background:#dff3fb}
+.dvu.lon .anh-ben img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;transition:transform .6s}
+.dvu.lon:hover .anh-ben img{transform:scale(1.05)}
+.dvu.lon .anh-ben .gan{z-index:2}
 /* nút nổi */
 .zalo-noi{position:fixed;right:22px;bottom:24px;z-index:60;width:62px;height:62px;border-radius:18px;display:block;box-shadow:0 14px 30px -10px rgba(0,104,255,.8);text-decoration:none}.zalo-noi svg{width:62px;height:62px;display:block;position:relative;z-index:1}
 .zalo-noi::before{content:"";position:absolute;inset:0;border-radius:18px;border:2px solid #0068ff;animation:vong 2s ease-out infinite}
@@ -281,6 +298,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
 
 @media (max-width:980px){
   .hero .khung,.ts,.hoi .khung,.lh .hop{grid-template-columns:minmax(0,1fr)}
+  .mh .phieu{left:-24px}
   .kenh a>span{min-width:0}.kenh b{overflow-wrap:anywhere}
   .mh{max-width:440px;width:100%;margin:10px auto 0}
   .luoi{grid-template-columns:1fr 1fr}
@@ -307,6 +325,9 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   .luoi,.ck{grid-template-columns:1fr}
   .dvu.lon{grid-column:auto}
   .dvu.rong{grid-template-columns:1fr}
+  .dvu.lon{grid-template-columns:1fr}.dvu.lon .anh-ben{height:190px;order:-1}
+  .mh .phieu{position:relative;left:auto;bottom:auto;width:auto;margin:-28px 14px 0}
+  .mh .noi.a{display:none}
   .dai{margin-top:-60px}
   .dai .hop div{padding:16px 14px;gap:10px}
   .dai i{width:38px;height:38px;border-radius:12px}.dai i svg{width:19px;height:19px}
@@ -398,11 +419,11 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
       <svg class="lap" style="width:26px;height:26px;left:-30px;top:30px"><use href="#i-sao"/></svg>
       <svg class="lap" style="width:18px;height:18px;right:30px;bottom:-40px;animation-delay:1s"><use href="#i-sao"/></svg>
       <svg class="lap" style="width:14px;height:14px;left:46%;top:-44px;animation-delay:2s"><use href="#i-sao"/></svg>
+      <div class="anh-chinh"><img src="/hinh/nhan-vien.svg" alt="Nhân viên VieGreen lau sàn" width="600" height="600"></div>
       <div class="phieu">
         <div class="tren"><b><svg><use href="#i-phieu"/></svg>Báo giá nhanh</b><span class="the-nho">30 giây</span></div>
         <div class="dv chon"><span class="o"></span>Vệ sinh sau xây dựng</div>
         <div class="dv"><span class="o"></span>Vệ sinh định kỳ văn phòng</div>
-        <div class="dv"><span class="o"></span>Đánh bóng / phủ bóng sàn</div>
         <div class="dt"><span>Diện tích</span><b>300 m²</b></div>
         <div class="thanh"><i></i></div>
         <div class="gia"><small>Ví dụ · 300 m² · chưa gồm VAT</small><b>6.600.000 đ</b><small>Giá tham khảo, chốt sau khảo sát</small></div>
@@ -441,32 +462,38 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
     <div class="dau-muc hien"><span class="nhan"><svg><use href="#i-la"/></svg>Dịch vụ</span><h2 style="margin-top:12px">Một đầu mối cho <span class="gach">mọi việc làm sạch</span></h2><p>Anh chị chỉ cần gọi một số, VieGreen khảo sát và báo giá theo đúng việc cần làm.</p></div>
     <div class="luoi">
       <article class="dvu lon hien">
-        <span class="gan">Dành cho trường học</span>
+        <div class="noi-dung">
         <div class="ic"><svg><use href="#i-truong"/></svg></div>
         <h3>Vệ sinh trường học</h3>
         <p>Nhân viên thường trực quét sân trường và giữ nhà vệ sinh luôn sạch. Mỗi lượt có phiếu kiểm tra kèm ảnh trước và sau, cuối tháng gửi báo cáo cho nhà trường.</p>
         <div class="ds"><span><svg><use href="#i-ok"/></svg>Quét mã QR mỗi lượt dọn</span><span><svg><use href="#i-ok"/></svg>Ảnh trước &amp; sau</span><span><svg><use href="#i-ok"/></svg>Báo cáo tháng</span></div>
         <a class="xem" href="tel:0922225263">Gọi tư vấn cho trường <svg><use href="#i-mui"/></svg></a>
+        </div>
+        <div class="anh-ben"><span class="gan">Dành cho trường học</span><img src="/hinh/truong-hoc.svg" alt="Vệ sinh trường học" loading="lazy"></div>
       </article>
       <article class="dvu hien" style="--mau:#ef8a4a">
+        <div class="anh"><img src="/hinh/nha-o.svg" alt="Nhà ở, văn phòng sạch sẽ" loading="lazy"></div>
         <div class="ic" style="background:linear-gradient(135deg,#f6a15b,#e3703b)"><svg><use href="#i-nha"/></svg></div>
         <h3>Tổng vệ sinh nhà ở, văn phòng</h3>
         <p>Làm định kỳ hoặc theo đợt: lau kính, cọ nhà vệ sinh, bếp, sàn, sân và máng nước. Hợp với dịp dọn nhà đón Tết.</p>
         <a class="xem" href="/baogia/?nguon=website">Xem giá ước tính <svg><use href="#i-mui"/></svg></a>
       </article>
       <article class="dvu hien" style="--mau:#5f6fe6">
+        <div class="anh"><img src="/hinh/sau-xay-dung.svg" alt="Vệ sinh sau xây dựng" loading="lazy"></div>
         <div class="ic" style="background:linear-gradient(135deg,#7c8cff,#4e5fd8)"><svg><use href="#i-xd"/></svg></div>
         <h3>Vệ sinh sau xây dựng</h3>
         <p>Cạo sơn, keo, xi măng bám, hút bụi, chà sàn, lau kính. Bàn giao công trình sạch, sẵn sàng sử dụng.</p>
         <a class="xem" href="/baogia/?nguon=website">Xem giá ước tính <svg><use href="#i-mui"/></svg></a>
       </article>
       <article class="dvu hien" style="--mau:#f2a20c">
+        <div class="anh"><img src="/hinh/pin-mat-troi.svg" alt="Vệ sinh tấm pin mặt trời" loading="lazy"></div>
         <div class="ic" style="background:linear-gradient(135deg,#ffcf3f,#f2a20c)"><svg><use href="#i-pin"/></svg></div>
         <h3>Vệ sinh tấm pin mặt trời</h3>
         <p>Rửa bụi, rêu, phân chim bằng nước sạch và chổi mềm, không dùng hoá chất mạnh. Liên hệ để khảo sát mái và hệ thống.</p>
         <a class="xem" href="tel:0922225263">Gọi khảo sát <svg><use href="#i-mui"/></svg></a>
       </article>
       <article class="dvu hien" style="--mau:#1493c4">
+        <div class="anh"><img src="/hinh/san-the-thao.svg" alt="Sân Pickleball, Tennis" loading="lazy"></div>
         <div class="ic" style="background:linear-gradient(135deg,#3fc3e8,#1493c4)"><svg><use href="#i-san"/></svg></div>
         <h3>Sân Pickleball, Tennis</h3>
         <p>Xịt rửa mặt sân, sơn kẻ lại vạch theo đúng kích thước sân.</p>
