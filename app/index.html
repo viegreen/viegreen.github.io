@@ -4,59 +4,108 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VIEGREEN</title>
-<meta name="theme-color" content="#0d6b61">
+<meta name="theme-color" content="#0a4f48">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="VIEGREEN">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--xanh:#0d6b61;--xanh2:#17a383;--chu:#10201d;--mo:#5f716d;--nen:#eef4f2}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--nen);color:var(--chu);min-height:100vh;display:flex;flex-direction:column}
-  header{background:linear-gradient(135deg,var(--xanh2),var(--xanh));color:#fff;padding:calc(28px + env(safe-area-inset-top)) 22px 64px;text-align:center}
-  header img{width:76px;height:76px;border-radius:20px;background:#fff;object-fit:contain;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-  header h1{margin:14px 0 4px;font-size:24px;letter-spacing:.5px}
-  header p{margin:0;opacity:.9;font-size:14px}
-  main{width:100%;max-width:480px;margin:-40px auto 0;padding:0 16px 28px;flex:1}
-  a.nut{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:16px 18px;margin-bottom:12px;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(10,40,35,.06),0 8px 24px rgba(10,40,35,.08)}
-  a.nut:active{transform:scale(.99)}
-  .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;flex:0 0 46px;background:#e2f4ef}
-  .nut b{display:block;font-size:16.5px}
-  .nut small{display:block;color:var(--mo);font-size:13px;margin-top:2px;line-height:1.35}
-  .nut .mui{margin-left:auto;color:var(--mo);font-size:20px}
-  #cai{display:none;width:100%;border:0;border-radius:14px;padding:14px;font-size:16px;font-weight:700;background:var(--xanh);color:#fff;margin:6px 0 12px;cursor:pointer}
-  .goi-y{font-size:13px;color:var(--mo);line-height:1.5;background:#fff;border-radius:14px;padding:12px 14px}
-  footer{text-align:center;color:var(--mo);font-size:12px;padding:0 0 calc(16px + env(safe-area-inset-bottom))}
+  :root{--dam:#0a4f48;--xanh:#0e7a6b;--la:#17a383;--chanh:#c8f169;--kem:#f5f8f3;--chu:#12221f;--mo:#5b6d69;--vien:#e3ebe7;--font:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;font-family:var(--font);background:var(--kem);color:var(--chu);min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+  header{position:relative;overflow:hidden;color:#fff;padding:calc(30px + env(safe-area-inset-top)) 22px 92px;
+    background:radial-gradient(700px 360px at 100% -20%,#1fb08f 0%,transparent 60%),radial-gradient(520px 300px at -20% 120%,#0f8a78 0%,transparent 55%),linear-gradient(160deg,#0b5b52 0%,#08403a 100%)}
+  header::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:24px 24px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 90%);mask-image:linear-gradient(180deg,#000,transparent 90%);pointer-events:none}
+  .dau{position:relative;z-index:1;max-width:520px;margin:0 auto}
+  .hang{display:flex;align-items:center;gap:12px}
+  .hang img{width:52px;height:52px;border-radius:16px;background:#fff;object-fit:contain;padding:4px;box-shadow:0 10px 26px -8px rgba(0,0,0,.4)}
+  .hang b{display:block;font-size:20px;letter-spacing:.03em}
+  .hang small{display:block;font-size:13px;opacity:.8}
+  .hang a{margin-left:auto;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);text-decoration:none;font-size:19px}
+  header h1{font-size:28px;line-height:1.2;margin:28px 0 6px;letter-spacing:-.02em}
+  header h1 em{font-style:normal;background:linear-gradient(90deg,var(--chanh),#7ef0c8);-webkit-background-clip:text;background-clip:text;color:transparent}
+  header p{margin:0;opacity:.85;font-size:15px}
+  main{width:100%;max-width:520px;margin:-64px auto 0;padding:0 16px 24px;flex:1;position:relative;z-index:2}
+  .the-chinh{display:block;text-decoration:none;color:#fff;border-radius:26px;padding:22px;margin-bottom:14px;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#0e7a6b,#17a383);box-shadow:0 22px 40px -20px rgba(14,122,107,.8)}
+  .the-chinh::after{content:"";position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;background:rgba(200,241,105,.22)}
+  .the-chinh .nhan{display:inline-block;font-size:12px;font-weight:700;background:var(--chanh);color:#0b2a24;padding:4px 10px;border-radius:999px}
+  .the-chinh b{display:block;font-size:22px;margin:12px 0 4px;letter-spacing:-.01em}
+  .the-chinh small{display:block;font-size:14px;opacity:.9;max-width:320px;line-height:1.45}
+  .the-chinh .mui{position:absolute;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;background:var(--chanh);color:#0b2a24;display:grid;place-items:center;font-size:22px;font-weight:800;z-index:1}
+  .luoi{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  a.o{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--vien);border-radius:22px;padding:18px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s;box-shadow:0 1px 2px rgba(10,40,35,.04)}
+  a.o:active,.the-chinh:active{transform:scale(.98)}
+  .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff}
+  .ic svg{width:24px;height:24px}
+  a.o b{font-size:16.5px;line-height:1.25}
+  a.o small{color:var(--mo);font-size:13px;line-height:1.4}
+  #cai{display:none;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:999px;padding:15px;font:700 16px var(--font);background:var(--chanh);color:#0b2a24;margin:0 0 14px;cursor:pointer;box-shadow:0 10px 30px -12px rgba(160,210,60,.9)}
+  .goi-y{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--mo);line-height:1.5;background:#fff;border:1px dashed #cfe2db;border-radius:18px;padding:14px 16px;margin-top:14px}
+  .goi-y i{font-style:normal;font-size:20px}
+  .lien{display:flex;gap:10px;margin-top:14px}
+  .lien a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;border-radius:16px;background:#fff;border:1px solid var(--vien);text-decoration:none;color:var(--chu);font-weight:700;font-size:14.5px}
+  footer{text-align:center;color:var(--mo);font-size:12px;padding:6px 0 calc(18px + env(safe-area-inset-bottom))}
+  .hien{opacity:0;transform:translateY(14px);animation:len .55s ease forwards}
+  @keyframes len{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.hien{animation:none;opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header>
-  <img src="/icons/icon-192.png" alt="VIEGREEN">
-  <h1>VIEGREEN</h1>
-  <p>Chăm sóc không gian · Vệ sinh công nghiệp</p>
+  <div class="dau">
+    <div class="hang"><img src="/icons/icon-192.png" alt=""><div><b>VIEGREEN</b><small>Chăm sóc không gian</small></div><a href="tel:0922225263" aria-label="Gọi hotline">📞</a></div>
+    <h1 id="chao">Chào anh chị,<br><em>hôm nay làm gì?</em></h1>
+    <p>Chọn một mục bên dưới để bắt đầu.</p>
+  </div>
 </header>
 <main>
   <button id="cai">⬇ Cài VIEGREEN lên điện thoại</button>
-  <a class="nut" href="/baogia/"><span class="ic">💬</span><span><b>Báo giá cho khách</b><small>Khách chọn dịch vụ, nhập diện tích, xem giá ngay</small></span><span class="mui">›</span></a>
-  <a class="nut" href="/quanly/"><span class="ic">📊</span><span><b>Quản lý</b><small>Báo giá, khách hàng, kho, bán hàng, thị trường</small></span><span class="mui">›</span></a>
-  <a class="nut" href="/nhanvien/"><span class="ic">🧭</span><span><b>Nhân viên</b><small>Thị trường, đi công trình: ghé khách, check-in, đơn hàng</small></span><span class="mui">›</span></a>
-  <a class="nut" href="/"><span class="ic">🌿</span><span><b>Website công ty</b><small>Giới thiệu dịch vụ VIEGREEN</small></span><span class="mui">›</span></a>
-  <div class="goi-y" id="goi-y"></div>
+  <a class="the-chinh hien" href="/baogia/">
+    <span class="nhan">30 giây</span>
+    <b>Báo giá cho khách</b>
+    <small>Khách chọn dịch vụ, nhập diện tích, xem giá ước tính ngay và để lại số điện thoại.</small>
+    <span class="mui">→</span>
+  </a>
+  <div class="luoi">
+    <a class="o hien" style="animation-delay:.06s" href="/quanly/">
+      <span class="ic" style="background:linear-gradient(135deg,#7c8cff,#4e5fd8)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
+      <b>Quản lý</b><small>Báo giá, khách, kho, bán hàng, thị trường</small>
+    </a>
+    <a class="o hien" style="animation-delay:.12s" href="/nhanvien/">
+      <span class="ic" style="background:linear-gradient(135deg,#f6a15b,#e3703b)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/></svg></span>
+      <b>Nhân viên</b><small>Thị trường, công trình: ghé khách, check-in</small>
+    </a>
+    <a class="o hien" style="animation-delay:.18s" href="/">
+      <span class="ic" style="background:linear-gradient(135deg,#17a383,#0e7a6b)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+      <b>Website</b><small>Giới thiệu dịch vụ VieGreen</small>
+    </a>
+    <a class="o hien" style="animation-delay:.24s" href="https://zalo.me/0922225263" target="_blank" rel="noopener">
+      <span class="ic" style="background:linear-gradient(135deg,#3fc3e8,#1493c4)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12Z"/></svg></span>
+      <b>Nhắn Zalo</b><small>Hỏi nhanh VieGreen</small>
+    </a>
+  </div>
+  <div class="goi-y" id="goi-y"><i>📲</i><span id="goi-y-chu"></span></div>
 </main>
 <footer>Hotline / Zalo 0922 225 263 · viegreenbn@gmail.com</footer>
 <script>
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+  const h = new Date(Date.now() + (new Date().getTimezoneOffset() + 420) * 60000).getHours();
+  document.getElementById("chao").innerHTML = (h < 11 ? "Chào buổi sáng," : h < 14 ? "Chào buổi trưa," : h < 18 ? "Chào buổi chiều," : "Chào buổi tối,") + "<br><em>hôm nay làm gì?</em>";
   const daCai = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
-  const gy = document.getElementById("goi-y");
-  if (daCai) gy.style.display = "none";
-  else gy.innerHTML = ios
-    ? "<b>Cài lên iPhone:</b> mở trang này bằng Safari, bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) rồi chọn <b>Thêm vào MH chính</b>."
-    : "<b>Cài lên điện thoại:</b> bấm nút <b>Cài VIEGREEN</b> ở trên, hoặc mở menu ⋮ của Chrome rồi chọn <b>Thêm vào màn hình chính</b>.";
-  let hoi = null;
-  addEventListener("beforeinstallprompt", e => { e.preventDefault(); hoi = e; document.getElementById("cai").style.display = "block"; });
-  document.getElementById("cai").onclick = async () => { if (!hoi) return; hoi.prompt(); await hoi.userChoice; hoi = null; document.getElementById("cai").style.display = "none"; };
+  if (daCai) document.getElementById("goi-y").style.display = "none";
+  else document.getElementById("goi-y-chu").innerHTML = ios
+    ? "<b>Cài lên iPhone:</b> mở bằng Safari, bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) rồi chọn <b>Thêm vào MH chính</b>."
+    : "<b>Cài lên điện thoại:</b> bấm nút <b>Cài VIEGREEN</b>, hoặc mở menu ⋮ của Chrome rồi chọn <b>Thêm vào màn hình chính</b>.";
+  let hoi = null; const nut = document.getElementById("cai");
+  addEventListener("beforeinstallprompt", e => { e.preventDefault(); hoi = e; nut.style.display = "flex"; });
+  nut.onclick = async () => { if (!hoi) return; hoi.prompt(); await hoi.userChoice; hoi = null; nut.style.display = "none"; };
 </script>
 </body>
 </html>
