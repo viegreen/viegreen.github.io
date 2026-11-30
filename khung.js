@@ -15,8 +15,8 @@
     ".vg-du{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9;display:flex;align-items:center;gap:8px;" +
     "background:#0a4f48;color:#fff;font:600 13.5px system-ui,-apple-system,sans-serif;padding:8px 8px 8px 14px;border-radius:999px;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:opacity .4s}" +
     ".vg-du{white-space:nowrap;max-width:calc(100% - 24px)}.vg-du span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}" +
-    ".vg-du button{border:0;border-radius:999px;padding:7px 12px;font:700 13px system-ui,sans-serif;cursor:pointer;background:#c8f169;color:#0b2a24;white-space:nowrap;flex:none}" +
-    ".vg-du .x{background:transparent;color:#fff;padding:7px 8px;font-size:16px;line-height:1}";
+    ".vg-du button{border:0;border-radius:999px;padding:7px 12px;font:700 13px system-ui,sans-serif;cursor:pointer;background:#c8f169;color:#0b2a24;white-space:nowrap;flex:none;width:auto!important;margin:0!important}" +
+    ".vg-du .x{background:transparent!important;color:#fff!important;padding:7px 8px;font-size:16px;line-height:1}";
   document.head.insertAdjacentHTML("beforeend", "<style>" + css + "</style>");
   function nho() { try { var t = +localStorage.getItem(KEY); return t && Date.now() - t < 30 * NGAY; } catch (e) { return false; } }
   function luu(b) { try { b ? localStorage.setItem(KEY, Date.now()) : localStorage.removeItem(KEY); } catch (e) {} }
