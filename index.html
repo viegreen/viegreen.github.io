@@ -15,6 +15,7 @@
 <link rel="preload" as="image" href="/anh/sanh.jpg">
 <meta name="theme-color" content="#0a4f48">
 <link rel="icon" href="/icons/icon-192.png">
+<link rel="preload" as="image" href="/anh/sanh.jpg" fetchpriority="high">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -546,10 +547,23 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
 @media (max-width:1000px){.ck-luoi{grid-template-columns:1fr;gap:36px}.ck-luoi .ck div:nth-child(even),.ck-luoi .ck div:nth-child(even):hover{transform:none}#camket{padding-bottom:90px}}
 @media (max-width:640px){.ck-luoi .ck{grid-template-columns:1fr 1fr;gap:12px}.ck-luoi .ck div{padding:20px 16px}.ck-luoi .ck em{font-size:32px;right:12px;top:10px}.ck-luoi .ck b{font-size:16px}.ck-luoi .ck p{font-size:14px}.ck-luoi .ck i{width:42px;height:42px;border-radius:13px}}
 @media (max-width:340px){.ck-luoi .ck{grid-template-columns:1fr}}
+
+/* ===== Cải tiến 30/11 (3) ===== */
+.bo-qua{position:fixed;left:12px;top:-60px;z-index:100;background:var(--dam);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none;transition:top .2s}
+.bo-qua:focus{top:12px}
+.tet-nut{display:flex;flex-direction:column;align-items:center;gap:10px}
+.nhac-lich{display:inline-flex;align-items:center;gap:7px;color:#ffe9b0;font-weight:600;font-size:14px;text-decoration:none;border-bottom:1px dashed rgba(255,233,176,.55);padding-bottom:2px}
+.nhac-lich:hover{color:#fff;border-bottom-color:#fff}
+.nhac-lich svg{width:16px;height:16px}
+.hoi details p a{color:var(--xanh);font-weight:700}
+:focus-visible{outline:3px solid var(--la);outline-offset:3px}
+@media (max-width:640px){.tet-nut{align-items:stretch}.nhac-lich{justify-content:center;border:0}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "VieGreen", "alternateName": "Công ty TNHH VIEGREEN", "description": "Vệ sinh trường học, nhà ở, văn phòng, vệ sinh sau xây dựng, tấm pin mặt trời, sân Pickleball/Tennis tại Bắc Ninh.", "url": "https://viegreen.github.io/", "image": "https://viegreen.github.io/anh/og.jpg", "logo": "https://viegreen.github.io/icons/icon-512.png", "telephone": "+84922225263", "email": "viegreenbn@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Nội Đông", "addressLocality": "Bắc Lũng", "addressRegion": "Bắc Ninh", "addressCountry": "VN"}, "geo": {"@type": "GeoCoordinates", "latitude": 21.2584476, "longitude": 106.3333414}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "06:00", "closes": "20:00"}], "areaServed": ["Bắc Lũng", "Lục Nam", "Bắc Ninh"], "sameAs": ["https://www.facebook.com/viegreenbn"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "VieGreen", "alternateName": "Công ty TNHH VIEGREEN", "description": "Vệ sinh trường học, nhà ở, văn phòng, vệ sinh sau xây dựng, tấm pin mặt trời, sân Pickleball/Tennis tại Bắc Ninh.", "url": "https://viegreen.github.io/", "image": "https://viegreen.github.io/anh/og.jpg", "logo": "https://viegreen.github.io/icons/icon-512.png", "telephone": "+84922225263", "email": "viegreenbn@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Nội Đông", "addressLocality": "Bắc Lũng", "addressRegion": "Bắc Ninh", "addressCountry": "VN"}, "geo": {"@type": "GeoCoordinates", "latitude": 21.2584476, "longitude": 106.3333414}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "06:00", "closes": "20:00"}], "areaServed": ["Bắc Lũng", "Lục Nam", "Bắc Ninh"], "sameAs": ["https://www.facebook.com/viegreenbn"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Dịch vụ vệ sinh VieGreen", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Vệ sinh trường học"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tổng vệ sinh nhà ở, văn phòng"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Vệ sinh sau xây dựng"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Vệ sinh tấm pin mặt trời"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Vệ sinh sân Pickleball, Tennis"}}]}, "priceRange": "Báo giá miễn phí"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Báo giá có mất phí không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. VieGreen khảo sát và báo giá miễn phí. Anh chị cũng có thể xem giá ước tính ngay trên mạng bằng nút “Báo giá trong 30 giây”."}}, {"@type": "Question", "name": "Giá ước tính trên mạng có phải giá cuối cùng không?", "acceptedAnswer": {"@type": "Answer", "text": "Đó là giá tham khảo. Giá chốt sau khi khảo sát, ghi rõ từng hạng mục trong báo giá và không phát sinh ngoài báo giá."}}, {"@type": "Question", "name": "Khi nào thì thanh toán?", "acceptedAnswer": {"@type": "Answer", "text": "Sau khi nghiệm thu: kiểm tra cùng anh chị, gửi ảnh “sau”, anh chị hài lòng mới thanh toán."}}, {"@type": "Question", "name": "Có xuất hoá đơn VAT không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Anh chị báo khi đặt lịch để VieGreen xuất hoá đơn."}}, {"@type": "Question", "name": "Đặt lịch như thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Gọi hoặc nhắn Zalo 0922 225 263, hoặc điền mục Đặt lịch khảo sát ngay trên trang này. VieGreen gọi lại xác nhận giờ đến khảo sát."}}, {"@type": "Question", "name": "Làm xong có ảnh để kiểm tra không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Mỗi hạng mục được chụp ảnh trước khi làm và sau khi xong, gửi kèm khi nghiệm thu."}}, {"@type": "Question", "name": "Dọn nhà đón Tết có ưu đãi không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Đặt lịch trước Mùng 1 Tết (6/2/2027) được giảm 10%, tối đa 300.000 đ."}}, {"@type": "Question", "name": "VieGreen nhận làm ở đâu?", "acceptedAnswer": {"@type": "Answer", "text": "Lục Nam, Bắc Lũng và toàn tỉnh Bắc Ninh (gồm địa bàn Bắc Giang cũ). Nhận lịch 6h – 20h hằng ngày."}}]}</script>
 </head>
 <body>
+<a class="bo-qua" href="#dichvu">Bỏ qua tới nội dung</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-goi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
@@ -788,7 +802,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
         <div class="dem-nhan">Còn đến Mùng 1 Tết (6/2/2027)</div>
         <div class="dem" id="dem" aria-label="Thời gian còn lại đến Mùng 1 Tết"><div><b id="d-ngay">--</b><small>ngày</small></div><div><b id="d-gio">--</b><small>giờ</small></div><div><b id="d-phut">--</b><small>phút</small></div><div><b id="d-giay">--</b><small>giây</small></div></div>
       </div>
-      <a class="nut chinh nut-tet" href="/baogia/?nguon=website-tet">Đặt lịch dọn Tết <svg class="i"><use href="#i-mui"/></svg></a>
+      <div class="tet-nut"><a class="nut chinh nut-tet" href="/baogia/?nguon=website-tet">Đặt lịch dọn Tết <svg class="i"><use href="#i-mui"/></svg></a><a class="nhac-lich" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Hạn+đặt+lịch+dọn+Tết+VieGreen+(giảm+10%25)&amp;dates=20270205/20270206&amp;details=Gọi/Zalo+0922+225+263+hoặc+https://viegreen.github.io/%23datlich" target="_blank" rel="noopener"><svg class="i"><use href="#i-gio"/></svg>Nhắc tôi trên Google Lịch</a></div>
     </div>
   </div>
 </div>
@@ -840,6 +854,9 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
       <details><summary>Giá ước tính trên mạng có phải giá cuối cùng không?</summary><p>Đó là giá tham khảo. Giá chốt sau khi khảo sát, ghi rõ từng hạng mục trong báo giá và không phát sinh ngoài báo giá.</p></details>
       <details><summary>Khi nào thì thanh toán?</summary><p>Sau khi nghiệm thu: kiểm tra cùng anh chị, gửi ảnh “sau”, anh chị hài lòng mới thanh toán.</p></details>
       <details><summary>Có xuất hoá đơn VAT không?</summary><p>Có. Anh chị báo khi đặt lịch để VieGreen xuất hoá đơn.</p></details>
+      <details><summary>Đặt lịch như thế nào?</summary><p>Gọi hoặc nhắn Zalo 0922 225 263, hoặc điền mục <a href="#datlich">Đặt lịch khảo sát</a> ngay trên trang này. VieGreen gọi lại xác nhận giờ đến khảo sát.</p></details>
+      <details><summary>Làm xong có ảnh để kiểm tra không?</summary><p>Có. Mỗi hạng mục được chụp ảnh trước khi làm và sau khi xong, gửi kèm khi nghiệm thu.</p></details>
+      <details><summary>Dọn nhà đón Tết có ưu đãi không?</summary><p>Có. Đặt lịch trước Mùng 1 Tết (6/2/2027) được giảm 10%, tối đa 300.000 đ.</p></details>
       <details><summary>VieGreen nhận làm ở đâu?</summary><p>Lục Nam, Bắc Lũng và toàn tỉnh Bắc Ninh (gồm địa bàn Bắc Giang cũ). Nhận lịch 6h – 20h hằng ngày.</p></details>
     </div>
   </div>

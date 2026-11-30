@@ -1,5 +1,5 @@
 // Cho phép cài VIEGREEN lên màn hình chính. Luôn lấy bản mới từ mạng, chỉ dùng bản đã lưu khi mất mạng.
-const KHO = "viegreen-v22";
+const KHO = "viegreen-v23";
 const TRANG = ["/", "/app/", "/baogia/", "/nhanvien/", "/quanly/", "/a/", "/khung.js", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png", "/logo.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(KHO).then(c => c.addAll(TRANG)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== KHO).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

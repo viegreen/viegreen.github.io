@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /quanly/
+Disallow: /nhanvien/
+Disallow: /a/
+Disallow: /app/
+
+Sitemap: https://viegreen.github.io/sitemap.xml
