@@ -292,6 +292,21 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
 .doi .diem-doi{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin:0 0 26px;padding:0;list-style:none}
 .doi .diem-doi li{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:600}
 .doi .diem-doi svg{width:22px;height:22px;flex:none;color:#0b2a24;background:var(--chanh);border-radius:50%;padding:4px}
+/* đầu trang ảnh tràn */
+.hero{background:#073a35;min-height:720px;display:flex;align-items:center}
+.hero .nen-anh{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%;z-index:0;transform-origin:100% 50%;animation:troiNen 30s ease-in-out infinite alternate}
+@keyframes troiNen{from{transform:scale(1.02)}to{transform:scale(1.08)}}
+.hero .lop-phu{position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(5,44,40,.96) 0%,rgba(5,44,40,.88) 32%,rgba(5,44,40,.45) 58%,rgba(5,44,40,.05) 80%),linear-gradient(0deg,rgba(5,44,40,.55),transparent 35%)}
+.hero::after{z-index:0;-webkit-mask-image:linear-gradient(90deg,#000 0%,transparent 55%);mask-image:linear-gradient(90deg,#000 0%,transparent 55%)}
+.hero .khung{grid-template-columns:1.05fr .95fr;width:min(1180px,100% - 40px)}
+.mh2{position:relative;height:420px}
+.noi2{position:absolute;display:flex;gap:12px;align-items:center;padding:12px 16px 12px 12px;border-radius:18px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 20px 40px -20px rgba(0,0,0,.5);color:#fff}
+.noi2 i{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--chanh);color:#0b2a24;flex:none}
+.noi2 i svg{width:21px;height:21px}
+.noi2 b{display:block;font-size:15px}.noi2 small{display:block;font-size:12.5px;opacity:.85}
+.noi2.b{right:4%;top:6%;animation:troi 6s ease-in-out infinite}
+.noi2.a{left:6%;bottom:4%;animation:troi 6s ease-in-out infinite 1.5s}
+.anh-hoi{display:block;width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:50% 30%;border-radius:24px;margin-top:22px;box-shadow:var(--bong)}
 /* nút nổi */
 .zalo-noi{position:fixed;right:22px;bottom:24px;z-index:60;width:62px;height:62px;border-radius:18px;display:block;box-shadow:0 14px 30px -10px rgba(0,104,255,.8);text-decoration:none}.zalo-noi svg{width:62px;height:62px;display:block;position:relative;z-index:1}
 .zalo-noi::before{content:"";position:absolute;inset:0;border-radius:18px;border:2px solid #0068ff;animation:vong 2s ease-out infinite}
@@ -312,6 +327,10 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   .mh .phieu{left:-24px}
   .kenh a>span{min-width:0}.kenh b{overflow-wrap:anywhere}
   .mh{max-width:440px;width:100%;margin:10px auto 0}
+  .mh2{display:none}
+  .hero{min-height:0}
+  .hero .lop-phu{background:linear-gradient(180deg,rgba(5,44,40,.72) 0%,rgba(5,44,40,.86) 55%,rgba(5,44,40,.96) 100%)}
+  .hero .nen-anh{object-position:70% 50%}
   .luoi{grid-template-columns:1fr 1fr}
   .dvu.lon{grid-column:span 2}
   .dvu.rong{grid-template-columns:auto 1fr}
@@ -415,7 +434,8 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
 </header>
 
 <section class="hero">
-  <svg class="la-nen" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-la"/></svg>
+  <img class="nen-anh" src="/anh/sanh.jpg" alt="" fetchpriority="high">
+  <div class="lop-phu" aria-hidden="true"></div>
   <div class="khung">
     <div>
       <span class="vung"><svg class="i"><use href="#i-dinh"/></svg>Nội Đông · Bắc Lũng · Bắc Ninh</span>
@@ -431,21 +451,9 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
         <span><svg><use href="#i-ok"/></svg>Có hoá đơn VAT</span>
       </div>
     </div>
-    <div class="mh hien" aria-hidden="true">
-      <svg class="lap" style="width:26px;height:26px;left:-30px;top:30px"><use href="#i-sao"/></svg>
-      <svg class="lap" style="width:18px;height:18px;right:30px;bottom:-40px;animation-delay:1s"><use href="#i-sao"/></svg>
-      <svg class="lap" style="width:14px;height:14px;left:46%;top:-44px;animation-delay:2s"><use href="#i-sao"/></svg>
-      <div class="anh-chinh"><img src="/anh/nhan-vien.jpg" alt="Nhân viên VieGreen lau sàn" width="779" height="939"></div>
-      <div class="phieu">
-        <div class="tren"><b><svg><use href="#i-phieu"/></svg>Báo giá nhanh</b><span class="the-nho">30 giây</span></div>
-        <div class="dv chon"><span class="o"></span>Vệ sinh sau xây dựng</div>
-        <div class="dv"><span class="o"></span>Vệ sinh định kỳ văn phòng</div>
-        <div class="dt"><span>Diện tích</span><b>300 m²</b></div>
-        <div class="thanh"><i></i></div>
-        <div class="gia"><small>Ví dụ · 300 m² · chưa gồm VAT</small><b>6.600.000 đ</b><small>Giá tham khảo, chốt sau khảo sát</small></div>
-      </div>
-      <div class="noi b"><i><svg><use href="#i-anh"/></svg></i>Ảnh trước &amp; sau</div>
-      <div class="noi a"><i><svg><use href="#i-co"/></svg></i>Nghiệm thu cùng khách</div>
+    <div class="mh2" aria-hidden="true">
+      <div class="noi2 b hien"><i><svg><use href="#i-anh"/></svg></i><span><b>Ảnh trước &amp; sau</b><small>Cho từng hạng mục</small></span></div>
+      <div class="noi2 a hien"><i><svg><use href="#i-co"/></svg></i><span><b>Nghiệm thu cùng khách</b><small>Hài lòng mới thanh toán</small></span></div>
     </div>
   </div>
   <svg class="song" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 40 480 40 720 20S1200 0 1440 30v50H0z" fill="#f5f8f3"/></svg>
@@ -612,6 +620,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
       <span class="nhan"><svg><use href="#i-la"/></svg>Hỏi đáp</span><h2 style="margin-top:12px">Anh chị hay hỏi</h2>
       <p class="nho" style="font-size:16px;margin-top:14px">Những câu hỏi thường gặp khi đặt dịch vụ vệ sinh.</p>
       <div class="hop-goi"><i><svg><use href="#i-goi"/></svg></i><div><span class="nho">Chưa thấy câu trả lời? Gọi hoặc nhắn Zalo</span><br><a href="tel:0922225263" style="font-weight:800;font-size:18px;text-decoration:none;color:var(--dam)">0922 225 263</a></div></div>
+      <img class="anh-hoi" src="/anh/nhan-vien.jpg" alt="Nhân viên VieGreen" loading="lazy">
     </div>
     <div class="hien">
       <details open><summary>Báo giá có mất phí không?</summary><p>Không. VieGreen khảo sát và báo giá miễn phí. Anh chị cũng có thể xem giá ước tính ngay trên mạng bằng nút “Báo giá trong 30 giây”.</p></details>
