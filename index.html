@@ -511,6 +511,41 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   .bao-noi{bottom:96px}
 }
 @media (prefers-reduced-motion:reduce){.mo-cua i,.hm-noi>div{animation:none}}
+
+/* ===== Làm đẹp 30/11 (2) ===== */
+.dau-muc .nhan,.lh .trai .nhan{background:var(--nhat);padding:7px 14px 7px 11px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(23,163,131,.18)}
+.dau-muc h2{text-wrap:balance}
+.phuc-vu span.chip{padding:8px 16px 8px 8px;transition:transform .2s,box-shadow .2s,border-color .2s;box-shadow:0 1px 2px rgba(10,40,35,.04)}
+.phuc-vu span.chip svg{width:30px;height:30px;padding:6px;border-radius:50%;background:var(--nhat);color:var(--xanh)}
+.phuc-vu span.chip:hover{transform:translateY(-2px);border-color:var(--la);box-shadow:var(--bong)}
+/* Cam kết: chữ bên trái, 4 thẻ so le bên phải */
+.ck-luoi{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr);gap:64px;align-items:center}
+.ck-luoi .dau-muc{margin-bottom:0}
+.ck-luoi .dau-muc .nut{margin-top:28px}
+.ck-luoi .ck{grid-template-columns:1fr 1fr;gap:20px}
+.ck-luoi .ck div{padding:30px 26px 28px;border-radius:24px;box-shadow:0 1px 2px rgba(10,40,35,.04)}
+.ck-luoi .ck div:nth-child(even){transform:translateY(36px)}
+.ck-luoi .ck div:nth-child(even):hover{transform:translateY(30px)}
+.ck-luoi .ck div.hien:not(.ra):nth-child(even){transform:translateY(60px)}
+.ck-luoi .ck i{background:linear-gradient(135deg,var(--la),var(--xanh));color:#fff;box-shadow:0 10px 20px -10px rgba(14,122,107,.8)}
+.ck-luoi .ck em{position:absolute;right:20px;top:14px;font-style:normal;font-weight:800;font-size:44px;line-height:1;color:var(--kem2);letter-spacing:-.04em;transition:color .25s}
+.ck-luoi .ck div:hover em{color:var(--nhat)}
+.ck-luoi .ck b,.ck-luoi .ck p,.ck-luoi .ck i{position:relative}
+#camket{padding-bottom:140px}
+/* nền chấm nhạt cho mục Hạng mục và Đặt lịch */
+#hangmuc,#datlich{position:relative;isolation:isolate;overflow-x:clip}
+#hangmuc::before,#datlich::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:radial-gradient(rgba(14,122,107,.13) 1.3px,transparent 1.5px);background-size:24px 24px;
+  -webkit-mask-image:radial-gradient(70% 60% at 50% 45%,#000 30%,transparent 75%);mask-image:radial-gradient(70% 60% at 50% 45%,#000 30%,transparent 75%)}
+#datlich::after{content:"";position:absolute;z-index:-1;width:420px;height:420px;right:-120px;top:40px;border-radius:50%;background:radial-gradient(circle,rgba(200,241,105,.35),transparent 65%);filter:blur(10px);pointer-events:none}
+.hm-noi>div{transition:border-color .2s,box-shadow .2s,background .2s}
+.hm-noi>div:hover{background:#fff;border-color:var(--vien);box-shadow:var(--bong)}
+/* chân trang: vạch màu trên cùng, chừa chỗ cho nút nổi */
+footer{position:relative;padding-bottom:40px}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--la),var(--chanh),var(--la))}
+@media (max-width:1000px){.ck-luoi{grid-template-columns:1fr;gap:36px}.ck-luoi .ck div:nth-child(even),.ck-luoi .ck div:nth-child(even):hover{transform:none}#camket{padding-bottom:90px}}
+@media (max-width:640px){.ck-luoi .ck{grid-template-columns:1fr 1fr;gap:12px}.ck-luoi .ck div{padding:20px 16px}.ck-luoi .ck em{font-size:32px;right:12px;top:10px}.ck-luoi .ck b{font-size:16px}.ck-luoi .ck p{font-size:14px}.ck-luoi .ck i{width:42px;height:42px;border-radius:13px}}
+@media (max-width:340px){.ck-luoi .ck{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "VieGreen", "alternateName": "Công ty TNHH VIEGREEN", "description": "Vệ sinh trường học, nhà ở, văn phòng, vệ sinh sau xây dựng, tấm pin mặt trời, sân Pickleball/Tennis tại Bắc Ninh.", "url": "https://viegreen.github.io/", "image": "https://viegreen.github.io/anh/og.jpg", "logo": "https://viegreen.github.io/icons/icon-512.png", "telephone": "+84922225263", "email": "viegreenbn@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Nội Đông", "addressLocality": "Bắc Lũng", "addressRegion": "Bắc Ninh", "addressCountry": "VN"}, "geo": {"@type": "GeoCoordinates", "latitude": 21.2584476, "longitude": 106.3333414}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "06:00", "closes": "20:00"}], "areaServed": ["Bắc Lũng", "Lục Nam", "Bắc Ninh"], "sameAs": ["https://www.facebook.com/viegreenbn"]}</script>
 </head>
@@ -728,13 +763,13 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
 </div>
 
 <section id="camket" style="padding-top:0">
-  <div class="khung">
-    <div class="dau-muc hien"><span class="nhan"><svg><use href="#i-la"/></svg>Cam kết</span><h2 style="margin-top:12px">Chăm sóc không gian,<br><span class="gach">Tri ân cội nguồn</span></h2></div>
+  <div class="khung ck-luoi">
+    <div class="dau-muc hien"><span class="nhan"><svg><use href="#i-la"/></svg>Cam kết</span><h2 style="margin-top:12px">Chăm sóc không gian,<br><span class="gach">Tri ân cội nguồn</span></h2><p>Bốn điều VieGreen giữ ở mọi công trình, từ căn nhà nhỏ đến trường học.</p><a class="nut dam" href="#datlich">Đặt lịch khảo sát <svg class="i"><use href="#i-mui"/></svg></a></div>
     <div class="ck">
-      <div class="hien"><i><svg><use href="#i-kim"/></svg></i><b>Minh bạch</b><p>Giá rõ trước khi làm, không phát sinh ngoài báo giá.</p></div>
-      <div class="hien"><i><svg><use href="#i-anh"/></svg></i><b>Có bằng chứng</b><p>Ảnh trước và sau cho từng hạng mục.</p></div>
-      <div class="hien"><i><svg><use href="#i-khien"/></svg></i><b>An toàn</b><p>Đồ bảo hộ đầy đủ, hoá chất cất giữ cẩn thận, nhất là ở trường học.</p></div>
-      <div class="hien"><i><svg><use href="#i-tay"/></svg></i><b>Tận tâm</b><p>Làm kỹ từng góc, nghiệm thu cùng khách khi bàn giao.</p></div>
+      <div class="hien"><em>01</em><i><svg><use href="#i-kim"/></svg></i><b>Minh bạch</b><p>Giá rõ trước khi làm, không phát sinh ngoài báo giá.</p></div>
+      <div class="hien"><em>02</em><i><svg><use href="#i-anh"/></svg></i><b>Có bằng chứng</b><p>Ảnh trước và sau cho từng hạng mục.</p></div>
+      <div class="hien"><em>03</em><i><svg><use href="#i-khien"/></svg></i><b>An toàn</b><p>Đồ bảo hộ đầy đủ, hoá chất cất giữ cẩn thận, nhất là ở trường học.</p></div>
+      <div class="hien"><em>04</em><i><svg><use href="#i-tay"/></svg></i><b>Tận tâm</b><p>Làm kỹ từng góc, nghiệm thu cùng khách khi bàn giao.</p></div>
     </div>
   </div>
 </section>
