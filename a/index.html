@@ -18,7 +18,7 @@
   const q = new URLSearchParams(location.search), ten = q.has("xem") ? "Báo giá · VIEGREEN" : q.has("ks") ? "Khảo sát · VIEGREEN" : q.has("wc") ? "Phiếu vệ sinh · VIEGREEN"
     : q.has("gh") ? "Giao hàng · VIEGREEN" : q.has("nv") ? "Nhân viên · VIEGREEN" : q.has("yc") ? "Báo giá vệ sinh nhanh · VIEGREEN" : "VIEGREEN";
   if (q.get("nv")) location.replace("/nhanvien/?nv=" + encodeURIComponent(q.get("nv")));   // app nhân viên: nhớ mã trên máy
-  else moKhung(location.search.replace(/^\?/, ""), ten);
+  else moKhung(location.search.replace(/^\?/, ""), ten, null, true);   // trang cho khách: không mang tài khoản Google (tránh lỗi nhiều tài khoản)
 </script>
 </body>
 </html>
