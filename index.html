@@ -431,6 +431,86 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   footer{padding:48px 0 110px}
   footer .cot{grid-template-columns:1fr;gap:28px}
 }
+
+/* ===== Thêm 30/11: tính năng mới ===== */
+.tien-do{position:fixed;left:0;top:0;height:3px;width:100%;z-index:70;background:linear-gradient(90deg,var(--la),var(--chanh));transform-origin:left;transform:scaleX(0);pointer-events:none}
+.top nav a.dang{color:#fff}.top nav a.dang::after{transform:scaleX(1)}
+.top.dac nav a.dang,.top.cuon nav a.dang{color:var(--xanh)}
+.mo-cua{display:inline-flex;align-items:center;gap:8px;margin-left:10px;padding:7px 14px;border-radius:999px;font-size:13.5px;font-weight:700;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);vertical-align:middle}
+.mo-cua i{width:9px;height:9px;border-radius:50%;background:#7dff9b;box-shadow:0 0 0 0 rgba(125,255,155,.7);animation:nhip 1.8s infinite}
+.mo-cua.dong i{background:#ffc35c;animation:none}
+@keyframes nhip{70%{box-shadow:0 0 0 9px rgba(125,255,155,0)}100%{box-shadow:0 0 0 0 rgba(125,255,155,0)}}
+.hm{background:#fff;border-radius:32px;box-shadow:var(--bong);padding:40px;border:1px solid var(--vien)}
+.hm-the{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.hm-the button{display:inline-flex;align-items:center;gap:9px;border:1.5px solid var(--vien);background:#fff;color:var(--chu);font:700 15px var(--font);padding:11px 18px;border-radius:999px;cursor:pointer;transition:all .2s}
+.hm-the button svg{width:19px;height:19px;color:var(--xanh)}
+.hm-the button:hover{border-color:var(--la)}
+.hm-the button[aria-selected=true]{background:var(--dam);border-color:var(--dam);color:#fff;box-shadow:0 10px 22px -12px rgba(10,79,72,.9)}
+.hm-the button[aria-selected=true] svg{color:var(--chanh)}
+.hm-noi{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.hm-noi[hidden]{display:none}
+.hm-noi>div{background:var(--kem);border-radius:18px;padding:22px 20px;border:1px solid var(--kem2);animation:hmLen .45s ease both}
+.hm-noi>div:nth-child(2){animation-delay:.06s}.hm-noi>div:nth-child(3){animation-delay:.12s}.hm-noi>div:nth-child(4){animation-delay:.18s}
+@keyframes hmLen{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.hm-noi b{display:flex;align-items:center;gap:10px;font-size:16.5px;margin-bottom:12px}
+.hm-noi b span{width:30px;height:30px;border-radius:10px;background:var(--nhat);color:var(--xanh);display:grid;place-items:center;font-size:14px;flex:none}
+.hm-noi ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.hm-noi li{display:flex;gap:9px;font-size:14.5px;color:#33463f;line-height:1.45}
+.hm-noi li svg{width:17px;height:17px;color:var(--la);flex:none;margin-top:2px}
+.hm-chan{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:26px;padding-top:22px;border-top:1px dashed var(--vien)}
+.hm-chan p{margin:0;color:var(--mo);font-size:14.5px}
+.dl{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;align-items:stretch}
+.dl-form{background:#fff;border-radius:32px;box-shadow:var(--bong2);padding:40px;border:1px solid var(--vien)}
+.dl-luoi{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.dl-luoi .rong{grid-column:1/-1}
+.dl-form label{display:block;font-weight:700;font-size:14px;color:#2c3d39}
+.dl-form label small{font-weight:500;color:var(--mo)}
+.dl-form input,.dl-form select,.dl-form textarea{display:block;width:100%;margin-top:7px;font:500 16px var(--font);color:var(--chu);background:var(--kem);border:1.5px solid var(--vien);border-radius:14px;padding:13px 14px;outline:none;transition:border-color .2s,box-shadow .2s,background .2s}
+.dl-form textarea{min-height:84px;resize:vertical}
+.dl-form input:focus,.dl-form select:focus,.dl-form textarea:focus{border-color:var(--la);background:#fff;box-shadow:0 0 0 4px rgba(23,163,131,.15)}
+.dl-form .sai{border-color:#e0574f!important;box-shadow:0 0 0 4px rgba(224,87,79,.13)!important}
+.buoi{display:flex;gap:8px;margin-top:7px}
+.buoi label{flex:1;position:relative;cursor:pointer}
+.buoi input{position:absolute;opacity:0;pointer-events:none}
+.buoi span{display:block;text-align:center;padding:12px 6px;border-radius:14px;border:1.5px solid var(--vien);background:var(--kem);font-weight:700;font-size:14.5px;transition:all .2s}
+.buoi input:checked+span{background:var(--dam);border-color:var(--dam);color:#fff}
+.buoi input:focus-visible+span{box-shadow:0 0 0 4px rgba(23,163,131,.25)}
+.dl-nut{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.dl-nut .nut{flex:1 1 200px}
+.nut.zalo{background:#0068ff;color:#fff;box-shadow:0 10px 24px -12px rgba(0,104,255,.9)}
+.nut.zalo:hover{background:#0057d6}
+.nut.zalo svg{width:24px;height:24px}
+.dl-ghi{margin:14px 0 0;font-size:13.5px;color:var(--mo)}
+.dl-ben{border-radius:32px;overflow:hidden;position:relative;color:#fff;background:linear-gradient(165deg,#0b5b52,#062f2b);padding:40px;display:flex;flex-direction:column;justify-content:flex-end;min-height:420px;box-shadow:var(--bong2)}
+.dl-ben img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.38}
+.dl-ben::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,47,43,.1),rgba(6,47,43,.92) 62%);z-index:1}
+.dl-ben>*{position:relative;z-index:2}
+.dl-ben h3{font-size:26px;margin:0 0 18px}
+.dl-buoc{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:b}
+.dl-buoc li{display:flex;gap:14px;align-items:flex-start;font-size:15px;color:rgba(255,255,255,.9)}
+.dl-buoc li::before{counter-increment:b;content:counter(b);flex:none;width:30px;height:30px;border-radius:50%;background:var(--chanh);color:#0b2a24;font-weight:800;display:grid;place-items:center;font-size:14px}
+.dl-buoc b{color:#fff;display:block}
+.bao-noi{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);opacity:0;z-index:90;background:#0b2a24;color:#fff;padding:13px 20px;border-radius:14px;font-weight:600;font-size:15px;box-shadow:0 18px 40px -14px rgba(0,0,0,.5);transition:all .3s;pointer-events:none;max-width:calc(100% - 32px);text-align:center}
+.bao-noi.hien2{opacity:1;transform:translate(-50%,0)}
+.kenh2{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.kenh2 button{display:inline-flex;align-items:center;gap:8px;border:1.5px dashed var(--vien);background:transparent;border-radius:999px;padding:10px 16px;font:700 14px var(--font);color:var(--dam);cursor:pointer;transition:all .2s}
+.kenh2 button:hover{border-color:var(--la);background:#f3fbf8;border-style:solid}
+.kenh2 svg{width:18px;height:18px}
+.len-dau{position:fixed;right:22px;bottom:100px;z-index:55;width:48px;height:48px;border-radius:15px;border:0;background:#fff;color:var(--dam);box-shadow:var(--bong);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:all .3s}
+.len-dau.hien2{opacity:1;transform:none;pointer-events:auto}
+.len-dau svg{width:22px;height:22px;transform:rotate(-90deg)}
+@media (max-width:1000px){.hm-noi{grid-template-columns:1fr 1fr}.dl{grid-template-columns:1fr}.dl-ben{min-height:300px}}
+@media (max-width:640px){
+  .hm,.dl-form{padding:24px 18px;border-radius:24px}.dl-ben{padding:28px 22px;border-radius:24px}
+  .hm-the{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px 22px;padding:2px 18px 6px;scrollbar-width:none}.hm-the::-webkit-scrollbar{display:none}
+  .hm-the button{flex:none}
+  .hm-noi{grid-template-columns:1fr}
+  .dl-luoi{grid-template-columns:1fr}
+  .mo-cua{margin:10px 0 0}
+  .len-dau{right:16px;bottom:92px}
+  .bao-noi{bottom:96px}
+}
+@media (prefers-reduced-motion:reduce){.mo-cua i,.hm-noi>div{animation:none}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "VieGreen", "alternateName": "Công ty TNHH VIEGREEN", "description": "Vệ sinh trường học, nhà ở, văn phòng, vệ sinh sau xây dựng, tấm pin mặt trời, sân Pickleball/Tennis tại Bắc Ninh.", "url": "https://viegreen.github.io/", "image": "https://viegreen.github.io/anh/og.jpg", "logo": "https://viegreen.github.io/icons/icon-512.png", "telephone": "+84922225263", "email": "viegreenbn@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Nội Đông", "addressLocality": "Bắc Lũng", "addressRegion": "Bắc Ninh", "addressCountry": "VN"}, "geo": {"@type": "GeoCoordinates", "latitude": 21.2584476, "longitude": 106.3333414}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "06:00", "closes": "20:00"}], "areaServed": ["Bắc Lũng", "Lục Nam", "Bắc Ninh"], "sameAs": ["https://www.facebook.com/viegreenbn"]}</script>
 </head>
@@ -474,7 +554,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
 <header class="top" id="top">
   <div class="khung">
     <a class="logo" href="#"><img src="/icons/icon-192.png" alt=""><span>VieGreen<small>Chăm sóc không gian</small></span></a>
-    <nav aria-label="Mục chính"><a href="#dichvu">Dịch vụ</a><a href="#cachlam">Cách làm việc</a><a href="#camket">Cam kết</a><a href="#hoidap">Hỏi đáp</a><a href="#lienhe">Liên hệ</a></nav>
+    <nav aria-label="Mục chính"><a href="#dichvu">Dịch vụ</a><a href="#cachlam">Cách làm việc</a><a href="#camket">Cam kết</a><a href="#datlich">Đặt lịch</a><a href="#hoidap">Hỏi đáp</a><a href="#lienhe">Liên hệ</a></nav>
     <a class="nut vien bg-nut" href="/baogia/?nguon=website">Báo giá</a>
     <a class="nut chinh goi" href="tel:0922225263"><svg class="i"><use href="#i-goi"/></svg>0922 225 263</a>
   </div>
@@ -485,7 +565,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   <div class="lop-phu" aria-hidden="true"></div>
   <div class="khung">
     <div>
-      <span class="vung"><svg class="i"><use href="#i-dinh"/></svg>Nội Đông · Bắc Lũng · Bắc Ninh</span>
+      <span class="vung"><svg class="i"><use href="#i-dinh"/></svg>Nội Đông · Bắc Lũng · Bắc Ninh</span><span class="mo-cua" id="mo-cua" hidden><i></i><span>Đang nhận lịch</span></span>
       <h1>Không gian sạch,<br><em>an tâm trọn vẹn.</em></h1>
       <p class="mo-ta">VieGreen nhận vệ sinh trường học, nhà ở, văn phòng và vệ sinh sau xây dựng. Báo giá rõ từng hạng mục, làm xong có ảnh trước và sau để anh chị kiểm tra.</p>
       <div class="hang-nut">
@@ -580,6 +660,17 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   </div>
 </section>
 
+<section id="hangmuc" style="padding-top:0">
+  <div class="khung">
+    <div class="dau-muc hien"><span class="nhan"><svg><use href="#i-phieu"/></svg>Hạng mục</span><h2 style="margin-top:12px">Làm gì trong <span class="gach">từng dịch vụ</span></h2><p>Chọn loại công việc để xem các việc VieGreen thường làm. Hạng mục cụ thể ghi rõ trong báo giá sau khi khảo sát.</p></div>
+    <div class="hm hien">
+      <div class="hm-the" role="tablist" aria-label="Chọn dịch vụ"><button type="button" role="tab" id="hmt-nha" aria-controls="hm-nha" aria-selected="true"><svg><use href="#i-nha"/></svg>Nhà ở</button><button type="button" role="tab" id="hmt-vp" aria-controls="hm-vp" aria-selected="false"><svg><use href="#i-vp"/></svg>Văn phòng</button><button type="button" role="tab" id="hmt-xd" aria-controls="hm-xd" aria-selected="false"><svg><use href="#i-xd"/></svg>Sau xây dựng</button><button type="button" role="tab" id="hmt-tr" aria-controls="hm-tr" aria-selected="false"><svg><use href="#i-truong"/></svg>Trường học</button></div>
+      <div class="hm-noi" id="hm-nha" role="tabpanel" aria-labelledby="hmt-nha"><div><b><span>1</span>Phòng khách, phòng ngủ</b><ul><li><svg><use href="#i-ok"/></svg>Quét mạng nhện trần, góc tường</li><li><svg><use href="#i-ok"/></svg>Lau bụi bàn ghế, tủ, kệ</li><li><svg><use href="#i-ok"/></svg>Hút bụi, lau sàn</li><li><svg><use href="#i-ok"/></svg>Lau cửa, kính, khung cửa sổ</li></ul></div><div><b><span>2</span>Bếp</b><ul><li><svg><use href="#i-ok"/></svg>Tẩy dầu mỡ mặt bếp, gạch ốp</li><li><svg><use href="#i-ok"/></svg>Lau ngoài tủ bếp, máy hút mùi</li><li><svg><use href="#i-ok"/></svg>Cọ bồn rửa, vòi nước</li><li><svg><use href="#i-ok"/></svg>Lau sàn bếp</li></ul></div><div><b><span>3</span>Nhà vệ sinh</b><ul><li><svg><use href="#i-ok"/></svg>Cọ bồn cầu, lavabo</li><li><svg><use href="#i-ok"/></svg>Tẩy ố gạch nền, gạch tường</li><li><svg><use href="#i-ok"/></svg>Lau gương, vòi sen, phụ kiện</li><li><svg><use href="#i-ok"/></svg>Khử mùi</li></ul></div><div><b><span>4</span>Ngoài trời</b><ul><li><svg><use href="#i-ok"/></svg>Quét, rửa sân</li><li><svg><use href="#i-ok"/></svg>Lau ban công, lan can</li><li><svg><use href="#i-ok"/></svg>Dọn máng nước</li><li><svg><use href="#i-ok"/></svg>Lau cổng, hàng rào</li></ul></div></div><div class="hm-noi" id="hm-vp" role="tabpanel" aria-labelledby="hmt-vp" hidden><div><b><span>1</span>Khu làm việc</b><ul><li><svg><use href="#i-ok"/></svg>Lau bàn ghế, tủ hồ sơ</li><li><svg><use href="#i-ok"/></svg>Hút bụi thảm, lau sàn</li><li><svg><use href="#i-ok"/></svg>Lau vách kính, cửa</li><li><svg><use href="#i-ok"/></svg>Lau công tắc, tay nắm cửa</li></ul></div><div><b><span>2</span>Khu chung</b><ul><li><svg><use href="#i-ok"/></svg>Sảnh, lễ tân</li><li><svg><use href="#i-ok"/></svg>Hành lang, cầu thang, thang máy</li><li><svg><use href="#i-ok"/></svg>Phòng họp</li><li><svg><use href="#i-ok"/></svg>Khu pantry, bếp nhỏ</li></ul></div><div><b><span>3</span>Nhà vệ sinh</b><ul><li><svg><use href="#i-ok"/></svg>Cọ bồn cầu, bồn tiểu, lavabo</li><li><svg><use href="#i-ok"/></svg>Lau gương, vách ngăn</li><li><svg><use href="#i-ok"/></svg>Bổ sung giấy, xà phòng (nếu có sẵn)</li><li><svg><use href="#i-ok"/></svg>Khử mùi</li></ul></div><div><b><span>4</span>Rác & định kỳ</b><ul><li><svg><use href="#i-ok"/></svg>Gom rác, thay túi rác</li><li><svg><use href="#i-ok"/></svg>Lau kính mặt trong theo đợt</li><li><svg><use href="#i-ok"/></svg>Làm theo lịch tuần / tháng</li><li><svg><use href="#i-ok"/></svg>Ghi phiếu từng lượt</li></ul></div></div><div class="hm-noi" id="hm-xd" role="tabpanel" aria-labelledby="hmt-xd" hidden><div><b><span>1</span>Làm sạch thô</b><ul><li><svg><use href="#i-ok"/></svg>Gom rác vụn, bao bì sau thi công</li><li><svg><use href="#i-ok"/></svg>Hút bụi mịn toàn bộ</li><li><svg><use href="#i-ok"/></svg>Quét bụi trần, tường</li></ul></div><div><b><span>2</span>Tẩy vết bám</b><ul><li><svg><use href="#i-ok"/></svg>Cạo sơn, keo, xi măng bám sàn</li><li><svg><use href="#i-ok"/></svg>Tẩy vết bám trên kính, khung nhôm</li><li><svg><use href="#i-ok"/></svg>Lau ổ điện, công tắc, khung cửa</li></ul></div><div><b><span>3</span>Làm sạch tinh</b><ul><li><svg><use href="#i-ok"/></svg>Chà sàn bằng máy</li><li><svg><use href="#i-ok"/></svg>Lau kính trong và ngoài</li><li><svg><use href="#i-ok"/></svg>Vệ sinh nhà vệ sinh, thiết bị mới</li></ul></div><div><b><span>4</span>Bàn giao</b><ul><li><svg><use href="#i-ok"/></svg>Kiểm tra cùng chủ nhà</li><li><svg><use href="#i-ok"/></svg>Gửi ảnh trước và sau</li><li><svg><use href="#i-ok"/></svg>Công trình sẵn sàng sử dụng</li></ul></div></div><div class="hm-noi" id="hm-tr" role="tabpanel" aria-labelledby="hmt-tr" hidden><div><b><span>1</span>Sân trường</b><ul><li><svg><use href="#i-ok"/></svg>Quét sân, gom lá, rác</li><li><svg><use href="#i-ok"/></svg>Hành lang, cầu thang</li><li><svg><use href="#i-ok"/></svg>Khu để xe</li></ul></div><div><b><span>2</span>Nhà vệ sinh học sinh</b><ul><li><svg><use href="#i-ok"/></svg>Dọn theo lượt trong ngày</li><li><svg><use href="#i-ok"/></svg>Quét mã QR mỗi lượt dọn</li><li><svg><use href="#i-ok"/></svg>Cọ rửa, khử mùi</li></ul></div><div><b><span>3</span>Lớp học, phòng chức năng</b><ul><li><svg><use href="#i-ok"/></svg>Lau bàn ghế, bảng</li><li><svg><use href="#i-ok"/></svg>Lau sàn, cửa sổ</li><li><svg><use href="#i-ok"/></svg>Theo lịch nhà trường</li></ul></div><div><b><span>4</span>Báo cáo</b><ul><li><svg><use href="#i-ok"/></svg>Phiếu kiểm tra từng lượt</li><li><svg><use href="#i-ok"/></svg>Ảnh trước và sau</li><li><svg><use href="#i-ok"/></svg>Báo cáo cuối tháng</li></ul></div></div>
+      <div class="hm-chan"><p>Cần thêm việc khác? Ghi vào phần ghi chú khi đặt lịch, VieGreen báo giá thêm.</p><a class="nut dam" href="#datlich">Đặt lịch khảo sát <svg class="i"><use href="#i-mui"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
 <section class="qt" id="cachlam">
   <div class="khung">
     <div class="dau-muc giua hien"><span class="nhan"><svg><use href="#i-la"/></svg>Cách làm việc</span><h2 style="margin-top:12px">Rõ ràng từ lúc báo giá<br>đến lúc bàn giao</h2></div>
@@ -667,6 +758,40 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   </div>
 </div>
 
+<section id="datlich">
+  <div class="khung">
+    <div class="dau-muc hien"><span class="nhan"><svg><use href="#i-gio"/></svg>Đặt lịch</span><h2 style="margin-top:12px">Đặt lịch khảo sát <span class="gach">miễn phí</span></h2><p>Điền vài dòng rồi gửi qua Zalo hoặc tin nhắn. VieGreen gọi lại xác nhận giờ đến khảo sát.</p></div>
+    <div class="dl">
+      <form class="dl-form hien" id="dl-form" novalidate>
+        <div class="dl-luoi">
+          <label class="rong">Dịch vụ cần làm<select id="dl-dv"><option>Tổng vệ sinh nhà ở</option><option>Vệ sinh văn phòng</option><option>Vệ sinh sau xây dựng</option><option>Vệ sinh trường học</option><option>Dọn nhà đón Tết</option><option>Vệ sinh tấm pin mặt trời</option><option>Sân Pickleball, Tennis</option><option>Việc khác</option></select></label>
+          <label>Ngày muốn khảo sát<input type="date" id="dl-ngay"></label>
+          <div><label id="dl-buoi-nhan">Buổi</label><div class="buoi" role="radiogroup" aria-labelledby="dl-buoi-nhan"><label><input type="radio" name="buoi" value="Sáng" checked><span>Sáng</span></label><label><input type="radio" name="buoi" value="Chiều"><span>Chiều</span></label><label><input type="radio" name="buoi" value="Gọi trước"><span>Gọi trước</span></label></div></div>
+          <label>Họ tên<input id="dl-ten" autocomplete="name" placeholder="VD: Chị Lan"></label>
+          <label>Số điện thoại<input id="dl-sdt" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"></label>
+          <label class="rong">Địa chỉ<input id="dl-dc" autocomplete="street-address" placeholder="Thôn / xã / phường, huyện"></label>
+          <label>Diện tích <small>(nếu biết)</small><input id="dl-dt" inputmode="numeric" placeholder="VD: 120 m²"></label>
+          <label>Ghi chú <small>(nếu có)</small><input id="dl-gc" placeholder="VD: nhà 3 tầng, cần xuất VAT"></label>
+        </div>
+        <div class="dl-nut">
+          <button type="button" class="nut zalo" data-gui="zalo"><svg><use href="#b-zalo"/></svg>Gửi qua Zalo</button>
+          <button type="button" class="nut nhe" data-gui="sms"><svg class="i"><use href="#i-tin"/></svg>Gửi tin nhắn</button>
+        </div>
+        <p class="dl-ghi">Bấm “Gửi qua Zalo”: nội dung được chép sẵn, mở Zalo VieGreen rồi dán vào ô chat. Thông tin chỉ gửi qua Zalo / tin nhắn của anh chị, trang web không lưu.</p>
+      </form>
+      <div class="dl-ben hien">
+        <img src="/anh/doi-ngu.jpg" alt="" loading="lazy">
+        <h3>Sau khi anh chị gửi</h3>
+        <ol class="dl-buoc">
+          <li><span><b>VieGreen gọi lại</b>Xác nhận ngày giờ đến khảo sát.</span></li>
+          <li><span><b>Khảo sát tận nơi, miễn phí</b>Xem hiện trạng, chụp ảnh “trước”.</span></li>
+          <li><span><b>Gửi báo giá từng hạng mục</b>Anh chị đồng ý mới làm.</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="hoi" id="hoidap">
   <div class="khung">
     <div class="hien">
@@ -698,6 +823,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
           <a href="https://www.facebook.com/viegreenbn" target="_blank" rel="noopener"><i class="thuong-hieu"><svg><use href="#b-fb"/></svg></i><span><small>Facebook</small><b>facebook.com/viegreenbn</b></span><svg class="i mui"><use href="#i-mui"/></svg></a>
           <a href="mailto:viegreenbn@gmail.com"><i style="background:linear-gradient(135deg,#f6a15b,#e3703b)"><svg><use href="#i-thu"/></svg></i><span><small>Email</small><b>viegreenbn@gmail.com</b></span><svg class="i mui"><use href="#i-mui"/></svg></a>
         </div>
+        <div class="kenh2"><button type="button" id="luu-so"><svg class="i"><use href="#i-goi"/></svg>Lưu số vào danh bạ</button><button type="button" id="chia-se"><svg class="i"><use href="#i-mui"/></svg>Chia sẻ trang này</button></div>
         <div class="ban-do"><iframe src="https://maps.google.com/maps?q=21.2584476,106.3333414&z=15&output=embed" loading="lazy" title="Bản đồ VieGreen – Nội Đông, Bắc Lũng, Bắc Ninh"></iframe>
           <div class="the-dc"><i><svg><use href="#i-dinh"/></svg></i><span><b>Nội Đông, Bắc Lũng, Bắc Ninh</b><a href="https://www.google.com/maps/search/?api=1&query=21.2584476%2C106.3333414" target="_blank" rel="noopener">Chỉ đường →</a></span></div></div>
       </div>
@@ -729,6 +855,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   </div>
 </footer>
 
+<div class="tien-do" id="tien-do" aria-hidden="true"></div><button class="len-dau" id="len-dau" type="button" aria-label="Lên đầu trang"><svg><use href="#i-mui"/></svg></button><div class="bao-noi" id="bao-noi" role="status" aria-live="polite"></div>
 <a class="zalo-noi" href="https://zalo.me/0922225263" target="_blank" rel="noopener" aria-label="Nhắn Zalo VieGreen"><svg><use href="#b-zalo"/></svg></a>
 <div class="thanh-duoi">
   <a class="nut dam" href="tel:0922225263"><svg class="i"><use href="#i-goi"/></svg>Gọi ngay</a>
@@ -757,6 +884,102 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
     document.querySelectorAll(".hien").forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + "ms"; io.observe(el); });
   } else document.querySelectorAll(".hien").forEach(el => el.classList.add("ra"));
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(function(){});
+</script>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var bao = function (t) { var o = $("bao-noi"); o.textContent = t; o.classList.add("hien2"); clearTimeout(bao.h); bao.h = setTimeout(function () { o.classList.remove("hien2"); }, 3600); };
+  // giờ Việt Nam: 6h – 20h nhận lịch
+  var mc = $("mo-cua");
+  function moCua() {
+    var d = new Date(Date.now() + (new Date().getTimezoneOffset() + 420) * 60000), h = d.getHours() + d.getMinutes() / 60, mo = h >= 6 && h < 20;
+    mc.classList.toggle("dong", !mo); mc.hidden = false;
+    mc.lastChild.textContent = mo ? "Đang nhận lịch · đến 20h" : "Ngoài giờ · nhắn Zalo, VieGreen gọi lại từ 6h";
+  }
+  moCua(); setInterval(moCua, 60000);
+  // thẻ hạng mục
+  var the = document.querySelectorAll(".hm-the button");
+  the.forEach(function (b) {
+    b.addEventListener("click", function () {
+      the.forEach(function (x) { var on = x === b; x.setAttribute("aria-selected", on); $(x.getAttribute("aria-controls")).hidden = !on; });
+      b.scrollIntoView({block: "nearest", inline: "center", behavior: "smooth"});
+    });
+    b.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      var a = [].slice.call(the), i = (a.indexOf(b) + (e.key === "ArrowRight" ? 1 : -1) + a.length) % a.length; a[i].focus(); a[i].click();
+    });
+  });
+  // đặt lịch
+  var F = ["dl-dv", "dl-ngay", "dl-ten", "dl-sdt", "dl-dc", "dl-dt", "dl-gc"], KEY = "vg-datlich";
+  var nd = $("dl-ngay"), hom = new Date(Date.now() + (new Date().getTimezoneOffset() + 420) * 60000);
+  nd.min = hom.getFullYear() + "-" + String(hom.getMonth() + 1).padStart(2, "0") + "-" + String(hom.getDate()).padStart(2, "0");
+  try { var c = JSON.parse(localStorage.getItem(KEY) || "{}"); F.forEach(function (k) { if (c[k] && k !== "dl-ngay") $(k).value = c[k]; }); } catch (e) {}
+  var q = new URLSearchParams(location.search); if (q.get("dv")) { [].forEach.call($("dl-dv").options, function (o) { if (o.text.toLowerCase().indexOf(q.get("dv").toLowerCase()) >= 0) $("dl-dv").value = o.text; }); }
+  $("dl-form").addEventListener("input", function (e) {
+    e.target.classList.remove("sai");
+    try { var o = {}; F.forEach(function (k) { o[k] = $(k).value; }); localStorage.setItem(KEY, JSON.stringify(o)); } catch (x) {}
+  });
+  function noiDung() {
+    var sdt = $("dl-sdt").value.replace(/[^\d+]/g, "").replace(/^\+84/, "0"), loi = null;
+    if (!$("dl-ten").value.trim()) loi = loi || "dl-ten";
+    if (!/^0\d{9,10}$/.test(sdt)) loi = loi || "dl-sdt";
+    if (!$("dl-dc").value.trim()) loi = loi || "dl-dc";
+    if (loi) { $(loi).classList.add("sai"); $(loi).focus(); bao(loi === "dl-sdt" ? "Số điện thoại chưa đúng (10–11 số)" : "Anh chị điền giúp " + (loi === "dl-ten" ? "họ tên" : "địa chỉ")); return null; }
+    var ngay = $("dl-ngay").value ? $("dl-ngay").value.split("-").reverse().join("/") : "sớm nhất có thể";
+    var buoi = (document.querySelector("input[name=buoi]:checked") || {}).value || "";
+    var d = ["ĐẶT LỊCH KHẢO SÁT – VieGreen", "Dịch vụ: " + $("dl-dv").value, "Ngày: " + ngay + (buoi ? " (" + buoi + ")" : ""), "Họ tên: " + $("dl-ten").value.trim(), "SĐT: " + sdt, "Địa chỉ: " + $("dl-dc").value.trim()];
+    if ($("dl-dt").value.trim()) d.push("Diện tích: " + $("dl-dt").value.trim());
+    if ($("dl-gc").value.trim()) d.push("Ghi chú: " + $("dl-gc").value.trim());
+    return d.join("\n");
+  }
+  function chepNgay(t) {
+    var a = document.createElement("textarea"); a.value = t; a.setAttribute("readonly", ""); a.style.cssText = "position:fixed;top:0;left:0;opacity:0;font-size:16px";
+    document.body.appendChild(a); a.select(); a.setSelectionRange(0, t.length);
+    var ok = false; try { ok = document.execCommand("copy"); } catch (e) {} a.remove(); return ok;
+  }
+  function chep(t) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t).then(function () { return true; }, function () { return false; });
+    var a = document.createElement("textarea"); a.value = t; a.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(a); a.select();
+    var ok = false; try { ok = document.execCommand("copy"); } catch (e) {} a.remove(); return Promise.resolve(ok);
+  }
+  document.querySelectorAll("[data-gui]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = noiDung(); if (!t) return;
+      if (b.dataset.gui === "sms") { location.href = "sms:0922225263" + (/iPhone|iPad|Mac/.test(navigator.userAgent) ? "&" : "?") + "body=" + encodeURIComponent(t); return; }
+      var ok = chepNgay(t);   // chép ngay trong lúc bấm (trước khi mở Zalo), điện thoại nào cũng cho
+      if (!ok && navigator.clipboard) navigator.clipboard.writeText(t).catch(function () {});
+      bao(ok ? "Đã chép nội dung. Dán vào ô chat Zalo VieGreen rồi gửi nhé!" : "Mở Zalo VieGreen, dán (hoặc gõ) nội dung rồi gửi nhé");
+      var w = window.open("https://zalo.me/0922225263", "_blank"); if (w) { try { w.opener = null; } catch (e) {} }
+      if (!w) setTimeout(function () { location.href = "https://zalo.me/0922225263"; }, 1200);
+    });
+  });
+  // lưu danh bạ (vCard) + chia sẻ
+  $("luu-so").addEventListener("click", function () {
+    var v = ["BEGIN:VCARD", "VERSION:3.0", "FN:VieGreen - Vệ sinh", "ORG:Công ty TNHH VIEGREEN", "TEL;TYPE=CELL,VOICE:+84922225263", "EMAIL:viegreenbn@gmail.com",
+      "URL:https://viegreen.github.io/", "ADR;TYPE=WORK:;;Nội Đông;Bắc Lũng;Bắc Ninh;;Việt Nam", "NOTE:Vệ sinh trường học, nhà ở, văn phòng, sau xây dựng. Nhận lịch 6h – 20h.", "END:VCARD"].join("\r\n");
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([v], {type: "text/vcard;charset=utf-8"})); a.download = "VieGreen.vcf";
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000); bao("Đã tải thẻ liên hệ, mở tệp để lưu vào danh bạ");
+  });
+  $("chia-se").addEventListener("click", function () {
+    var u = "https://viegreen.github.io/";
+    if (navigator.share) navigator.share({title: "VieGreen – Vệ sinh trường học, nhà ở, văn phòng", text: "Dịch vụ vệ sinh VieGreen ở Bắc Ninh, hotline 0922 225 263", url: u}).catch(function () {});
+    else chep(u).then(function (ok) { bao(ok ? "Đã chép đường dẫn trang" : u); });
+  });
+  // thanh tiến độ cuộn, nút lên đầu, menu sáng theo mục đang xem
+  var td = $("tien-do"), ld = $("len-dau"), chay = false;
+  function cuon() {
+    chay = false; var h = document.documentElement.scrollHeight - innerHeight;
+    td.style.transform = "scaleX(" + (h > 0 ? Math.min(1, scrollY / h) : 0) + ")"; ld.classList.toggle("hien2", scrollY > 900);
+  }
+  addEventListener("scroll", function () { if (!chay) { chay = true; requestAnimationFrame(cuon); } }, {passive: true}); cuon();
+  ld.addEventListener("click", function () { scrollTo({top: 0, behavior: "smooth"}); });
+  if ("IntersectionObserver" in window) {
+    var lk = {}; document.querySelectorAll(".top nav a").forEach(function (a) { lk[a.getAttribute("href").slice(1)] = a; });
+    var io2 = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { for (var k in lk) lk[k].classList.toggle("dang", k === e.target.id); } }); }, {rootMargin: "-45% 0px -50% 0px"});
+    Object.keys(lk).forEach(function (k) { if ($(k)) io2.observe($(k)); });
+  }
+})();
 </script>
 </body>
 </html>
