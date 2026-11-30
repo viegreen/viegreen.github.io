@@ -6,8 +6,13 @@
 <title>VieGreen – Vệ sinh trường học, nhà ở, văn phòng, sau xây dựng · Bắc Lũng, Bắc Ninh</title>
 <meta name="description" content="VieGreen (Nội Đông, Bắc Lũng, Bắc Ninh) nhận vệ sinh trường học, nhà ở, văn phòng, vệ sinh sau xây dựng tại Bắc Lũng, Lục Nam và toàn tỉnh Bắc Ninh. Báo giá rõ từng hạng mục, có ảnh trước và sau. Hotline/Zalo 0922 225 263.">
 <meta property="og:title" content="VieGreen – Chăm sóc không gian, Tri ân cội nguồn">
-<meta property="og:description" content="Vệ sinh trường học, nhà ở, văn phòng, sau xây dựng tại Lục Nam – Bắc Ninh. Báo giá trong 30 giây. Hotline/Zalo 0922 225 263.">
-<meta property="og:image" content="https://viegreen.github.io/icons/icon-512.png">
+<meta property="og:description" content="Vệ sinh trường học, nhà ở, văn phòng, sau xây dựng tại Bắc Lũng, Lục Nam – Bắc Ninh. Báo giá trong 30 giây. Hotline/Zalo 0922 225 263.">
+<meta property="og:image" content="https://viegreen.github.io/anh/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website"><meta property="og:url" content="https://viegreen.github.io/"><meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://viegreen.github.io/">
+<link rel="preload" as="image" href="/anh/sanh.jpg">
 <meta name="theme-color" content="#0a4f48">
 <link rel="icon" href="/icons/icon-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -307,6 +312,14 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
 .noi2.b{right:4%;top:6%;animation:troi 6s ease-in-out infinite}
 .noi2.a{left:6%;bottom:4%;animation:troi 6s ease-in-out infinite 1.5s}
 .anh-hoi{display:block;width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:50% 30%;border-radius:24px;margin-top:22px;box-shadow:var(--bong)}
+.top .bg-nut{margin-left:8px;padding:10px 18px;font-size:15px}
+.top.cuon .bg-nut{color:var(--dam);border-color:var(--vien);background:#fff}
+.ud .hop{min-height:340px;background:#073a35}
+.ud .hop .nen-tet{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 50%}
+.ud .hop::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,48,43,.96) 0%,rgba(6,48,43,.85) 40%,rgba(6,48,43,.15) 75%,rgba(6,48,43,0) 100%)}
+.ud .hop>div,.ud .hop>a{position:relative;z-index:2}
+.ud .hop>a{align-self:end}
+.anh-dt{display:none}
 /* nút nổi */
 .zalo-noi{position:fixed;right:22px;bottom:24px;z-index:60;width:62px;height:62px;border-radius:18px;display:block;box-shadow:0 14px 30px -10px rgba(0,104,255,.8);text-decoration:none}.zalo-noi svg{width:62px;height:62px;display:block;position:relative;z-index:1}
 .zalo-noi::before{content:"";position:absolute;inset:0;border-radius:18px;border:2px solid #0068ff;animation:vong 2s ease-out infinite}
@@ -328,6 +341,11 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   .kenh a>span{min-width:0}.kenh b{overflow-wrap:anywhere}
   .mh{max-width:440px;width:100%;margin:10px auto 0}
   .mh2{display:none}
+  .anh-dt{display:block;position:relative;margin-top:10px;border-radius:24px;overflow:hidden;border:4px solid rgba(255,255,255,.15);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+  .anh-dt img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:88% 50%}
+  .anh-dt span{position:absolute;left:12px;bottom:12px;display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.92);color:var(--dam);font-weight:700;font-size:14px;padding:8px 12px;border-radius:999px}
+  .anh-dt span svg{width:18px;height:18px;color:var(--la)}
+  .top .bg-nut{display:none}
   .hero{min-height:0}
   .hero .lop-phu{background:linear-gradient(180deg,rgba(5,44,40,.72) 0%,rgba(5,44,40,.86) 55%,rgba(5,44,40,.96) 100%)}
   .hero .nen-anh{object-position:70% 50%}
@@ -371,6 +389,10 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   .buoc h3{margin:0}
   .ud .hop{grid-template-columns:1fr;padding:32px 26px;border-radius:26px}
   .ud .den{right:-20px;top:-10px;width:120px}
+  .ud .hop{padding-top:250px}
+  .ud .hop .nen-tet{height:240px;object-position:85% 40%}
+  .ud .hop::before{background:linear-gradient(180deg,rgba(6,48,43,0) 0%,rgba(6,48,43,.15) 150px,#073a35 240px)}
+  .ud .hop>a{align-self:stretch}
   .lh .trai,.lh .phai{padding:30px 24px}
   .lh .hop{border-radius:26px}
   .mh .noi.a{left:-6px}.mh .noi.b{right:-4px}
@@ -388,6 +410,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   footer .cot{grid-template-columns:1fr;gap:28px}
 }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "VieGreen", "alternateName": "Công ty TNHH VIEGREEN", "description": "Vệ sinh trường học, nhà ở, văn phòng, vệ sinh sau xây dựng, tấm pin mặt trời, sân Pickleball/Tennis tại Bắc Ninh.", "url": "https://viegreen.github.io/", "image": "https://viegreen.github.io/anh/og.jpg", "logo": "https://viegreen.github.io/icons/icon-512.png", "telephone": "+84922225263", "email": "viegreenbn@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Nội Đông", "addressLocality": "Bắc Lũng", "addressRegion": "Bắc Ninh", "addressCountry": "VN"}, "geo": {"@type": "GeoCoordinates", "latitude": 21.2584476, "longitude": 106.3333414}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "06:00", "closes": "20:00"}], "areaServed": ["Bắc Lũng", "Lục Nam", "Bắc Ninh"], "sameAs": ["https://www.facebook.com/viegreenbn"]}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -429,6 +452,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
   <div class="khung">
     <a class="logo" href="#"><img src="/icons/icon-192.png" alt=""><span>VieGreen<small>Chăm sóc không gian</small></span></a>
     <nav aria-label="Mục chính"><a href="#dichvu">Dịch vụ</a><a href="#cachlam">Cách làm việc</a><a href="#camket">Cam kết</a><a href="#hoidap">Hỏi đáp</a><a href="#lienhe">Liên hệ</a></nav>
+    <a class="nut vien bg-nut" href="/baogia/?nguon=website">Báo giá</a>
     <a class="nut chinh goi" href="tel:0922225263"><svg class="i"><use href="#i-goi"/></svg>0922 225 263</a>
   </div>
 </header>
@@ -451,6 +475,7 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
         <span><svg><use href="#i-ok"/></svg>Có hoá đơn VAT</span>
       </div>
     </div>
+    <div class="anh-dt" aria-hidden="true"><img src="/anh/sanh.jpg" alt=""><span><svg><use href="#i-co"/></svg>Nghiệm thu cùng khách</span></div>
     <div class="mh2" aria-hidden="true">
       <div class="noi2 b hien"><i><svg><use href="#i-anh"/></svg></i><span><b>Ảnh trước &amp; sau</b><small>Cho từng hạng mục</small></span></div>
       <div class="noi2 a hien"><i><svg><use href="#i-co"/></svg></i><span><b>Nghiệm thu cùng khách</b><small>Hài lòng mới thanh toán</small></span></div>
@@ -603,7 +628,8 @@ footer .duoi{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,
 <div class="ud">
   <div class="khung">
     <div class="hop hien">
-      <svg class="den" viewBox="0 0 100 140" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="4"><path d="M50 0v18"/><rect x="34" y="18" width="32" height="10" rx="3"/><ellipse cx="50" cy="70" rx="40" ry="44"/><path d="M50 26v88M30 30c-14 26-14 54 0 80M70 30c14 26 14 54 0 80"/><rect x="36" y="112" width="28" height="9" rx="3"/><path d="M50 121v18"/></g></svg>
+      <img class="nen-tet" src="/anh/tet.jpg" alt="" loading="lazy">
+      <svg class="den" style="display:none" viewBox="0 0 100 140" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="4"><path d="M50 0v18"/><rect x="34" y="18" width="32" height="10" rx="3"/><ellipse cx="50" cy="70" rx="40" ry="44"/><path d="M50 26v88M30 30c-14 26-14 54 0 80M70 30c14 26 14 54 0 80"/><rect x="36" y="112" width="28" height="9" rx="3"/><path d="M50 121v18"/></g></svg>
       <div>
         <h2>Tổng vệ sinh đón Tết 2027</h2>
         <p>Đặt lịch trước 31/12/2026 được <span class="so">giảm 10%</span>, tối đa 300.000 đ.</p>
